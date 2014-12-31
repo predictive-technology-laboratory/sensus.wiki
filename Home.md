@@ -1,10 +1,10 @@
 Priorities
-* Interactive probes.
 * Unit testing.
-* Set up deployment to Android App Store.
+* Interactive probes.
 * Implement iOS system.
 * Set up deployment to iOS App Store.
-* Implement WP probes.
+* Implement WP system.
+* Set up deployment to WP store.
 
 Probes To Add
 * Web browser history.
