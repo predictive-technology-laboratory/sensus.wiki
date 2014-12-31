@@ -1,4 +1,5 @@
 Priorities
+* Interactive probes.
 * Unit testing.
 * Set up deployment to Android App Store.
 * Implement iOS system.
