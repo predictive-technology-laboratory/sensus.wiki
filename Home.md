@@ -1,6 +1,6 @@
 Priorities
+* Restriction range for random script trigger.
 * Unit testing via Xamarin Test Cloud.
-* Test Azure with enumerated values (e.g., TelephonyProbe).
 * Implement iOS system.
 * Set up deployment to iOS App Store.
 * Implement WP system.
