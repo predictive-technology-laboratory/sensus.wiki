@@ -2,6 +2,8 @@
 
 **Current minimum Android API level:**  16 (Android Framework 4.1)
 
+# Introduction
+
 The process for publishing a release to GitHub and the app stores is described below. In cases where the steps differ between Visual Studio and Xamarin Studio, the latter is described in parentheses.
 
 * Check out the most recent version of `develop`.
