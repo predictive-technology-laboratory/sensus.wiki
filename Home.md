@@ -4,7 +4,7 @@ Welcome to the Sensus Wiki! Here you will find information on using and developi
 # Using Sensus
 
 # Developing Sensus
-* [Development Priorities](Development priorities)
-* [Releasing Sensus](Releasing sensus)
+* [[Development Priorities]]
+* [[Releasing Sensus]]
 
 
