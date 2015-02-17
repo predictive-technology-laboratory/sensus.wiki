@@ -8,13 +8,13 @@ The process for publishing a release to GitHub and the app stores is described b
 
 * Check out the most recent version of `develop`.
 * Open the Sensus solution.
-* Determine the new Sensus release version based on the version at the top of this file and the Semantic Versioning guidelines (http://semver.org). Below, we'll refer to this new version as [RELVERSION].
+* Determine the new Sensus release version based on the version at the top of this file and the [Semantic Versioning Guidelines](http://semver.org). Below, we'll refer to this new version as [RELVERSION].
 * Update the release version at the top of this file to be [RELVERSION].
 
 # Platform-Specific Steps
 
 ## Android
-* Ensure that Sensus can be built at the current minimum Android API level. If it cannot be built, add backwards-compatible code to get it to build. See [Backwards Compatibility](Backwards Compatibility) for details on our approach.
+* Ensure that Sensus can be built at the current minimum Android API level. If it cannot be built, add backwards-compatible code to get it to build. See [[Backwards Compatibility]] for details on our approach.
 * Switch the target framework back to the latest Android version, and ensure that the minimum required API level is set as indicated at the top of this document.
 * Right-click on the Sensus.Android project, select Properties (Options), go to Android Manifest (Android Application), and increment "Version number" by 1.
 * Also under Android Manifest (Android Application), set "Version name" to [RELVERSION].
