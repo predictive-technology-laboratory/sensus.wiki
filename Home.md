@@ -1,11 +1,10 @@
-Priorities
-* Restriction range for random script trigger.
-* Unit testing via Xamarin Test Cloud.
-* Implement iOS system.
-* Set up deployment to iOS App Store.
-* Implement WP system.
-* Set up deployment to WP store.
+# Welcome
+Welcome to the Sensus Wiki! Here you will find information on using and developing Sensus.
 
-Probes To Add
-* Web browser history.
-* Twitter.
+# Using Sensus
+
+# Developing Sensus
+* [Development Priorities](Development priorities)
+* [Releasing Sensus](Releasing sensus)
+
+
