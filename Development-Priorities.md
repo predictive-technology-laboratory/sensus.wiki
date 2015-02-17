@@ -2,8 +2,8 @@
 * Restriction range for random script trigger.
 * Unit testing via Xamarin Test Cloud.
 * Probes
-** Web browser history.
-** Twitter.
+  * Web browser history.
+  * Twitter.
 
 # Android
 
