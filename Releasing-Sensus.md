@@ -14,7 +14,7 @@ The process for publishing a release to GitHub and the app stores is described b
 # Platform-Specific Steps
 
 ## Android
-* Ensure that Sensus can be built at the current minimum Android API level. If it cannot be built, add backwards-compatible code to get it to build. See [Backwards Compatibility] for details on our approach.
+* Ensure that Sensus can be built at the current minimum Android API level. If it cannot be built, add backwards-compatible code to get it to build. See [Backwards Compatibility](Backwards Compatibility) for details on our approach.
 * Switch the target framework back to the latest Android version, and ensure that the minimum required API level is set as indicated at the top of this document.
 * Right-click on the Sensus.Android project, select Properties (Options), go to Android Manifest (Android Application), and increment "Version number" by 1.
 * Also under Android Manifest (Android Application), set "Version name" to [RELVERSION].
