@@ -1,11 +1,33 @@
-Welcome to the Sensus Wiki! Here you will find information on using and developing Sensus.
-
 # Overview
-Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. It allows devices to monitor, save, and upload various data types. Example data types include GPS, compass, and accelerometer readings; light and sound conditions; and dynamic interactions carried out via natural language.
+Welcome to the Sensus Wiki. Here you will find information on using and developing Sensus. Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of information and coordinates the storage of data locally as well as remotely.
+
+# What is Sensus capable of collecting?
+The list of data types collected varies across platforms and devices. The most current list is shown below, with platform availability indicated in parentheses -- (A)ndroid, (i)OS, and (W)indows Phone:
+* Running applications (A)
+* Text messages (A)
+* Phone calls (A)
+* Bluetooth proximity (A)
+* Light level (A)
+* Sound level (A)
+* Battery level (A)
+* Screen status -- on/off (A)
+* Altitude (A)
+* Compass heading (A)
+* Location (A)
+* Acceleration (A)
+* Speed (A)
+* Cell tower (A)
+* WLAN access point (A)
+* Interactive scripts (A)
+
+# Who might want to use Sensus?
+Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields are likely to find a use for it, as are industrial companies and individuals interested in self-monitoring. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # Using Sensus
-Sensus is currently in development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing)!
+Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We have written an end-user [[Sensus Manual|manual]].
 
 # Developing Sensus
+Sensus has been developed under the liberal Apache 2.0 license, and you are welcome to contribute to its development. Below, you will find some useful information:
+* [[Configuring a Development System]]
 * [[Development Priorities]]
 * [[Releasing Sensus]]
