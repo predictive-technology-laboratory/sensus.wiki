@@ -24,7 +24,7 @@ The list of data types collected varies across platforms and devices. The most c
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields are likely to find a use for it, as are industrial companies and individuals interested in self-monitoring. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # Using Sensus
-Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We have written an end-user [[Sensus Manual|manual]].
+Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We have written an end-user [[manual|Sensus Manual]].
 
 # Developing Sensus
 Sensus has been developed under the liberal Apache 2.0 license, and you are welcome to contribute to its development. Below, you will find some useful information:
