@@ -1,5 +1,5 @@
 # Platform-Neutral
-* Restriction range for random script trigger
+* SensusR
 * Unit testing via Xamarin Test Cloud
 * Probes
   * Web browser history
