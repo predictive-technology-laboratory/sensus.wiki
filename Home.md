@@ -10,7 +10,7 @@ The list of data types collected varies across platforms and devices. The curren
 * Light level (A)
 * Sound level (A)
 * Battery level (A)
-* Screen status -- on/off (A)
+* Screen on/off (A)
 * Altitude (A)
 * Compass heading (A)
 * Location (A)
