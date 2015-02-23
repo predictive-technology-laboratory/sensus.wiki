@@ -4,7 +4,7 @@ All platforms (Android, iOS, and Windows Phone) change over time. The developers
 # Android
 We have the following goals:
 
-1. Provide compile-time checks on invalid use of Android APIs. For example, if we believe that Sensus is compatible with version 4.1 and higher of the Android framework, then the build should fail if we compile against, say, version 4.0. If the build does not fail, then we should lower our minimum required Android API level. If the build fails against Android version 4.1 or higher, then we either need to raise the minimum required API level or add backwards compatible code (the latter is preferred). Ensuring that Sensus compiles at our presumed minimum compatibility level is one easy way to ensure that all compatible devices will run Sensus properly. Of course, there's no replacement for on-device testing.
+1. Provide compile-time checks on invalid use of Android APIs. For example, if we believe that Sensus is compatible with version 4.1 and higher of the Android framework, then the build should fail if we compile against, say, version 4.0. If the build does not fail, then we should lower our minimum required Android API level. If the build fails against Android version 4.1 or higher, then we either need to raise the minimum required API level or add backwards compatible code (the latter is preferred). Ensuring that Sensus compiles at our presumed minimum compatibility level is one easy way to help ensure that all compatible devices will run Sensus properly. Of course, there's no replacement for on-device testing.
 
 2. Sensus should run with no errors on any version of the Android framework that is greater than or equal to the minimum. 
 
