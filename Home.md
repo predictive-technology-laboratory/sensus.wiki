@@ -28,7 +28,7 @@ Again, actual availability and reliability of these data types will depend on th
 # Using Sensus
 Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]].
 
-# The SensusR Package for R
+# The SensusR Package
 The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward. Our goal is to provide end-to-end functionality for data acquisition through analysis and visualization.
 
 # Developing Sensus
