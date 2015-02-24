@@ -1,1 +1,15 @@
 # Introduction
+Sensus is built on top of the [Xamarin](http://www.xamarin.com) framework. The reason for this is two-fold:  first, we aim for a crowd-sensing system that runs on all devices, be they Android, iOS, or Windows Phone; second, we do not have a large software development team to reimplement Sensus on each mobile OS. Xamarin allows us to write the vast majority of our code one time and run it natively on each mobile OS. This includes the user interface. A small amount of functionality must be reimplemented for each OS (e.g., interacting with the hardware sensors), but the overall economy of our approach is substantial. The tradeoff is cost:  Xamarin is not free, and C# (Xamarin's high-level language) is not as popular as Java (for Android) or Objective-C (for iOS). However, the tradeoff makes sense for our purposes as a research laboratory with minimal development staff.
+
+# Requirements
+Developing Sensus requires the following:
+
+* Sensus for Android:  Mac or Windows 7 OS with Xamarin Business
+* Sensus for iOS:  Mac (with optional Windows 7) OS with Xamarin Business
+* Sensus for Windows:  Windows 8 OS with Xamarin Business
+
+See the Xamarin documentation for additional information on these requirements.
+
+# Setup
+After installing Xamarin (targeting Xamarin Studio or Visual Studio), it should suffice to grab the latest updates, install the required packages and components, and build the Sensus solution.
+
