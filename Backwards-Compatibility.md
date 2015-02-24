@@ -8,7 +8,7 @@ We have the following goals:
 
 2. Sensus should run with no errors on any version of the Android framework that is greater than or equal to the minimum. 
 
-To achieve the above goals, we use a combination of compiler directives and runtime checks on the Android API. An example is the [Android screen probe](https://github.com/MatthewGerber/sensus/blob/develop/Sensus.Android/Probes/Device/AndroidScreenProbe.cs), a snippet of which is shown below:
+To achieve the above goals, we use a combination of compiler directives and runtime checks on the Android API. An example is the [`Android screen probe`](https://github.com/MatthewGerber/sensus/blob/develop/Sensus.Android/Probes/Device/AndroidScreenProbe.cs), a snippet of which is shown below:
 
     #if __ANDROID_20__
     if (Build.VERSION.SdkInt >= BuildVersionCodes.Lollipop)
@@ -17,7 +17,7 @@ To achieve the above goals, we use a combination of compiler directives and runt
     #endif
         screenOn = _powerManager.IsScreenOn;
 
-The IsInteractive property on the PowerManager class was introduced at API level 20. Thus, it cannot be referenced when compiling against anything less than API level 20. To satisfy goal (1) above, we frequently build Sensus against our presumed minimum compatible API level. The compiler directive in the snippet above allows us to do this while at the same time making use of the newest API features in our deployed apps. The `Build.VERSION.SdkInt` check ensures that, at runtime, Sensus will only use APIs that are actually installed on the device. This achieves goal (2) above. Together, this approach maximizes compile-time errors (giving us a chance to fix them before deployment) and minimizes runtime errors.
+The `IsInteractive` property on the `PowerManager` class was introduced at API level 20. Thus, it cannot be referenced when compiling against anything less than API level 20. To satisfy goal (1) above, we frequently build Sensus against our presumed minimum compatible API level. The compiler directive in the snippet above allows us to do this while at the same time making use of the newest API features in our deployed apps, which are built against the latest Android framework. The `Build.VERSION.SdkInt` check ensures that, at runtime, Sensus will only use APIs that are actually installed on the device. This achieves goal (2) above. Together, this approach maximizes compile-time errors (giving us a chance to fix them before deployment) and minimizes runtime errors.
 
 ## iOS
 
