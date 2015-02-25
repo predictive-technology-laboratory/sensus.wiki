@@ -7,9 +7,9 @@ The approach to obtaining your Sensus data will depending on how you have config
 ### File Local Data Store + Amazon S3
 Follow the instructions on the Amazon S3 [page](https://github.com/MatthewGerber/sensus/wiki/Amazon-Simple-Storage-Service-(S3)-Remote-Data-Store#downloading-data-from-amazon-s3).
 
-## File Local Data Store + Azure
+### File Local Data Store + Azure
 
-## File Local Data Store Only (No Remote Data Store)
+### File Local Data Store Only (No Remote Data Store)
 
 # Using SensusR
 
