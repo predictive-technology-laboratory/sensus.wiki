@@ -4,7 +4,7 @@ SensusR is a package written for the [R Statistical Computing Environment](http:
 # Obtaining Sensus Data
 The approach to obtaining your Sensus data will depending on how you have configured your Sensus Protocol. In particular, it will depend on your choice of Local Data Store, Remote Data Store, and configuration of each.
 
-## File Local Data Store + Amazon S3
+### File Local Data Store + Amazon S3
 Follow the instructions on the Amazon S3 [page](https://github.com/MatthewGerber/sensus/wiki/Amazon-Simple-Storage-Service-(S3)-Remote-Data-Store#downloading-data-from-amazon-s3).
 
 ## File Local Data Store + Azure
