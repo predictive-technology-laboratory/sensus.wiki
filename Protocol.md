@@ -2,7 +2,7 @@ A Protocol is a container for a set of [[Probes|Probe]], a [[Local Data Store]],
 
 # Walk-Through:  Creating a Protocol to Monitor Location and Compass Heading
 
-# Starting / Stopping a Protocol
+# Starting and Stopping a Protocol
 
-# Sharing / Loading a Protocol
+# Sharing and Loading a Protocol
 
