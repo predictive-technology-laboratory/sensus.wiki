@@ -10,5 +10,3 @@ The Sensus system is made up of the following primary components:
 * [[Protocol]]:  A Protocol is a container for a set of Probes, a Local Data Store, and (optionally) a Remote Data Store. A Protocol essentially defines a plan for collecting and storing data collected from a device.
 
 # The Main Screen
-
-# Walk-Through:  Creating a Protocol to Monitor Location and Compass Heading
