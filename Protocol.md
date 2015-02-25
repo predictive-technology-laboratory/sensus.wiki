@@ -1,0 +1,1 @@
+A Protocol is a container for a set of [[Probes|Probe]], a [[Local Data Store]], and (optionally) a [[Remote Data Store]]. A Protocol essentially defines a plan for collecting and storing data collected from a device.
