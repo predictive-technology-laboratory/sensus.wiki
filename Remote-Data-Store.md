@@ -1,0 +1,1 @@
+A Remote Data Store periodically transfers data from the device's non-volatile storage to a remote storage system (e.g., Amazon's Simple Storage Service).
