@@ -6,3 +6,5 @@ First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assu
 This will download all objects under `alpha` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command:
 
     find ./data -type f -exec sh -c 'cat {} >> ./all_data; echo >> ./all_data' \;
+
+Alternatives, you can use a third-part application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
