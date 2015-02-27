@@ -6,4 +6,4 @@ A Local Data Store periodically transfers data from running Probes' in-memory st
 
 In addition to the parameters shared by all [[Data Stores|Data Store]], Local Data Stores define the following parameters:
 
-* `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]].
+* `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]] associated with the [[Protocol]].
