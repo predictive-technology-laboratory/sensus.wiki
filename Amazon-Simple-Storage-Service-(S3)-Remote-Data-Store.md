@@ -27,17 +27,17 @@ You must first configure an S3 account. The best strategy is to use the Identity
                 "Sid": "PermissionForObjectOperations",
                 "Effect": "Allow",
                 "Action": [ "s3:PutObject" ],
-                "Resource": [ "arn:aws:s3:::<BUCKET>/*" ]
+                "Resource": [ "arn:aws:s3:::\<BUCKET\>/*" ]
             }
         ]
     }
 
-In the above policies, <BUCKET> is supplied by the person configuring Sensus and the S3 environment. This can be anything. Once you have created the two users above and attached their respective security policies, create a new S3 bucket named <BUCKET>. Also, you must keep note of the participant users Access Key and Secret Key.
+In the above policies, \<BUCKET\> is supplied by the person configuring Sensus and the S3 environment. This can be anything. Once you have created the two users above and attached their respective security policies, create a new S3 bucket named \<BUCKET\>. Also, you must keep note of the participant users Access Key and Secret Key.
 
 # Sensus Configuration
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
 
-* `Bucket`: Bucket into which data should be placed (see <BUCKET> above).
+* `Bucket`: Bucket into which data should be placed (see \<BUCKET\> above).
 
 * `Folder`: A logical folder within `Bucket` where data should be placed.
 
