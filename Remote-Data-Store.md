@@ -6,7 +6,7 @@ A Remote Data Store periodically transfers data from the device's [[Local Data S
 
 1. [[Console Remote Data Store]]:  All data accumulated in the [[Local Data Store]] is simply written to the logging console. This is used for debugging purposes and is not recommended for practical Sensus deployments since it provides no means of moving the data off of the device.
 
-In addition to the parameters defined for all [[Data Stores|Data Store]], Remote Data Stores define the following parameters:
+In addition to the parameters defined for [[Data Stores|Data Store]], Remote Data Stores define the following parameters:
 
 * `Require WiFi`:  Whether to require a WiFi connection when uploading data. If this is turned off, substantial data charges might result since data will be transferred over the cellular network.
 
