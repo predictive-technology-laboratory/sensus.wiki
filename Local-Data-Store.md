@@ -4,10 +4,6 @@ A Local Data Store periodically transfers data from running Probes' in-memory st
 
 2. [[RAM Local Data Store]]:  All data coming off the probes is stored in RAM. This is used for debugging purposes and is not recommended for practical Sensus deployments since it is a volatile storage mechanism.
 
-All Local Data Stores share the following parameters (see the above links for parameters specific to each type of Local Data Store):
-
-* `Name`:  Descriptive name for the data store.
-
-* `Commit Delay`:  How long to pause between each commit operation (milliseconds).
+In addition to the parameters shared by all [[Data Stores]], Local Data Stores define the following parameters:
 
 * `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]].
