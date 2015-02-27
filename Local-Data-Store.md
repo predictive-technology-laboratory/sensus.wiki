@@ -8,6 +8,6 @@ All Local Data Stores share the following parameters (see the above links for pa
 
 * `Name`:  Descriptive name for the data store.
 
-* Commit Delay:  How long to pause between each commit operation (milliseconds).
+* `Commit Delay`:  How long to pause between each commit operation (milliseconds).
 
-* Upload to Remote:  Whether or not to upload data to the [[Remote Data Store]].
+* `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]].
