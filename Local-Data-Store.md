@@ -6,7 +6,7 @@ A Local Data Store periodically transfers data from running Probes' in-memory st
 
 All Local Data Stores share the following parameters (see the above links for parameters specific to each type of Local Data Store):
 
-* Name:  Descriptive name for the data store.
+* `Name`:  Descriptive name for the data store.
 
 * Commit Delay:  How long to pause between each commit operation (milliseconds).
 
