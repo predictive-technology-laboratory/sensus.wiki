@@ -8,6 +8,6 @@ A Remote Data Store periodically transfers data from the device's [[Local Data S
 
 In addition to the parameters shared by all [[Data Stores|Data Store]], Remote Data Stores define the following parameters:
 
-* Require WiFi:  Whether to require a WiFi connection when uploading data. If this is turned off, substantial data charges might result since data will be transferred over the cellular network.
+* `Require WiFi`:  Whether to require a WiFi connection when uploading data. If this is turned off, substantial data charges might result since data will be transferred over the cellular network.
 
-* Require Charging:  Whether to require external power when uploading data.
+* `Require Charging`:  Whether to require external power when uploading data.
