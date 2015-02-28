@@ -3,7 +3,7 @@ Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile c
 # Who Might Want To Use Sensus?
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
-# What Is Sensus Capable Of Collecting?
+# What Can Sensus Collect?
 The list of data types collected varies across platforms and devices. The current list is shown below, with platform availability indicated in parentheses -- (A)ndroid, (i)OS, and (W)indows Phone:
 * Running applications (A)
 * Text messages (A)
