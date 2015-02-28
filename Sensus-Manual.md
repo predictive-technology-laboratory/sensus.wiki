@@ -1,4 +1,3 @@
-# Primary Components
 The Sensus system is made up of the following primary components:
 
 * [[Probe]]:  A Probe collects data from the device. For example, Sensus contains Probes for many of the hardware sensors. Sensus also contains Probes that can prompt the user for information, which is supplied via speech or textual input.
