@@ -4,7 +4,7 @@ A Remote Data Store periodically transfers data from the device's [[Local Data S
 
 1. [[Amazon Simple Storage Service (S3) Remote Data Store]]:  This is Amazon's cloud infrastructure. In order to use this Remote Data Store, you must register for an Amazon Web Services (AWS) account and establish an S3 bucket.
 
-1. [[Console Remote Data Store]]:  All data accumulated in the [[Local Data Store]] is simply written to the logging console. This is used for debugging purposes and is not recommended for practical Sensus deployments since it provides no means of moving the data off of the device.
+1. [[Console Remote Data Store]]:  All data accumulated in the [[Local Data Store]] are simply written to the logging console. This is used for debugging purposes and is not recommended for practical Sensus deployments since it provides no means of moving the data off of the device.
 
 # Sensus Configuration
 In addition to the parameters defined for [[Data Stores|Data Store]], Remote Data Stores define the following parameters:
