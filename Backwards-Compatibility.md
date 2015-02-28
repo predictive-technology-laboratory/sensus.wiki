@@ -1,4 +1,3 @@
-# Introduction
 All platforms (Android, iOS, and Windows Phone) change over time. The developers do their best to ensure that the most recent version of the platform is compatible with devices running older versions of the platform; however, this cannot always be perfectly achieved. This page describes our approach to ensuring that Sensus development proceeds safely as the various platforms mature.
 
 # Android
