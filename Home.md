@@ -1,4 +1,3 @@
-# Overview
 Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of data flowing through the device and coordinates the storage of these data locally as well as remotely. Sensus is currently under development, with an early release being available for Android. Other platforms (iOS and Windows Phone) should be coming along soon(ish).
 
 # Who Might Want To Use Sensus?
