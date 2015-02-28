@@ -1,0 +1,1 @@
+All data accumulated in the Local Data Store are simply written to the logging console. This is used for debugging purposes and is not recommended for practical Sensus deployments since it provides no means of moving the data off of the device.
