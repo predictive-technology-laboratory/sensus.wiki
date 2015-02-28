@@ -5,6 +5,7 @@ You must first configure an S3 account. The best strategy is to use the Identity
 
 * For the administrator (full control):
 
+```json
     {
         "Version": "2012-10-17",
         "Statement":
@@ -16,9 +17,11 @@ You must first configure an S3 account. The best strategy is to use the Identity
             }
         ]
     }
+```
 
 * For the participant (upload only):
 
+```json
     {
         "Version": "2012-10-17",
         "Statement":
@@ -27,10 +30,11 @@ You must first configure an S3 account. The best strategy is to use the Identity
                 "Sid": "PermissionForObjectOperations",
                 "Effect": "Allow",
                 "Action": [ "s3:PutObject" ],
-                "Resource": [ "arn:aws:s3:::\<BUCKET\>/*" ]
+                "Resource": [ "arn:aws:s3:::<BUCKET>/*" ]
             }
         ]
     }
+```
 
 In the above policies, \<BUCKET\> is supplied by the person configuring Sensus and the S3 environment. This can be anything. Once you have created the two users above and attached their respective security policies, create a new S3 bucket named \<BUCKET\>. Also, you must keep note of the participant users Access Key and Secret Key.
 
