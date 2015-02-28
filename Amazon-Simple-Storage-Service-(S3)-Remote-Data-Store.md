@@ -1,7 +1,7 @@
 The Amazon S3 Remote Data Store provides the ability to upload data from the device to Amazon's Simple Storage Service (S3).
 
 # Prerequisites
-You must first configure an S3 account. The best strategy is to use the Identity and Access Management (IAM) to establish two user types:  an administrator, who has full access to all data; and a participant, who is only permitted to upload data to the S3 account. Each of these users should be IAM accounts, i.e., you should not use your root account for either of these two roles. The security policies for each of these roles are shown below:
+You must first configure an S3 account. The best strategy is to use the Identity and Access Management (IAM) service to establish two users:  an administrator, who has full access to all data; and a participant, who is only permitted to upload data to the S3 account. Each of these users should be IAM accounts, i.e., you should not use your root account for either of these two roles. The security policies for each of these roles are shown below:
 
 * For the administrator (full control):
 
