@@ -1,7 +1,7 @@
-The Amazon S3 Remote Data Store provides the ability to upload data from the device to Amazon's Simple Storage Service (S3).
+The Amazon S3 Remote Data Store allows Sensus to upload data from the device to Amazon's Simple Storage Service (S3).
 
 # Prerequisites
-You must first configure an S3 account. The best strategy is to use the Identity and Access Management (IAM) service to establish two users:  an administrator, who has full access to all data; and a participant, who is only permitted to upload data to the S3 account. Each of these users should be IAM accounts, i.e., you should not use your root account for either of these two roles. The security policies for each of these roles are shown below:
+You must first configure an Amazon S3 account. The best strategy is to use the Identity and Access Management (IAM) service to establish two users:  an administrator, who has full access to all data; and a participant, who is only permitted to upload data to the S3 account. The participant account will be used by all participants in the Sensus-based collection experiment. Each of these users (administrator and participant) should be IAM accounts, i.e., you should not use your root account for either of these two roles. The security policies for each of these roles are shown below:
 
 * For the administrator (full control):
 
@@ -36,7 +36,7 @@ You must first configure an S3 account. The best strategy is to use the Identity
     }
 ```
 
-In the above policies, \<BUCKET\> is supplied by the person configuring Sensus and the S3 environment. This can be anything. Once you have created the two users above and attached their respective security policies, create a new S3 bucket named \<BUCKET\>. Also, you must keep note of the participant users Access Key and Secret Key.
+In the above policies, \<BUCKET\> is an arbitrary but unique identifier used by Sensus and the S3 environment to indicate the location of data. Once you have created the two users above and attached to them their respective security policies, create a new S3 bucket named \<BUCKET\>. Also, you must keep note of the Access Key and Secret Key for each of the two users.
 
 # Sensus Configuration
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
