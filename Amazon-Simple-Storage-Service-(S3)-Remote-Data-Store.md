@@ -54,7 +54,7 @@ First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assu
 
     aws s3 cp --recursive s3://sensus/alpha ./data
 
-This will download all objects under `alpha` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command:
+This will download all objects under `alpha` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command after the one above:
 
     find ./data -type f -exec sh -c 'cat {} >> ./all_data; echo >> ./all_data' \;
 
