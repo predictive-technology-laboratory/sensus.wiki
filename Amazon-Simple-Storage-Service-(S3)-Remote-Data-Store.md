@@ -43,7 +43,7 @@ In addition to the parameters defined for [[Remote Data Stores|Remote Data Store
 
 * `Bucket`: Bucket into which data should be placed (see \<BUCKET\> above).
 
-* `Folder`: A logical folder within `Bucket` where data should be placed.
+* `Folder`: A logical folder within `Bucket` where data should be placed. This can be empty.
 
 * `Access Key`:  The Amazon S3 access key associated with the participant account.
 
