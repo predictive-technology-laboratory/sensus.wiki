@@ -58,4 +58,6 @@ This will download all objects under `alpha` into the directory `data`, creating
 
     find ./data -type f -exec sh -c 'cat {} >> ./all_data; echo >> ./all_data' \;
 
+The above command will consolidate all files under `./data` into the file `./all_data`.
+
 Alternatively, you can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
