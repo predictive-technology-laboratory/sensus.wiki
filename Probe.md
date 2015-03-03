@@ -23,4 +23,4 @@ Sensus defines the following Probes, with platform availability indicated in par
 * WLAN access point (A)
 * Interactive scripts (A)
 
-Actual availability and reliability of these data types will depend on the actual device being used.
+Availability and reliability of these Probes will depend on the device being used.
