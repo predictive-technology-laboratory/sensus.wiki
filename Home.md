@@ -4,25 +4,7 @@ Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile c
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # What Can Sensus Collect?
-The list of data types collected varies across platforms and devices. The current list is shown below, with platform availability indicated in parentheses -- (A)ndroid, (i)OS, and (W)indows Phone:
-* Running applications (A)
-* Text messages (A)
-* Phone calls (A)
-* Bluetooth proximity (A)
-* Light level (A)
-* Sound level (A)
-* Battery level (A)
-* Screen on/off (A)
-* Altitude (A)
-* Compass heading (A)
-* Location (A)
-* Acceleration (A)
-* Speed (A)
-* Cell tower (A)
-* WLAN access point (A)
-* Interactive scripts (A)
-
-Again, actual availability and reliability of these data types will depend on the actual device being used.
+The list of data types collected varies across platforms and devices. The current list can be found [here](https://github.com/MatthewGerber/sensus/wiki/Probe#sensus-probes). Actual availability and reliability of these data types will depend on the actual device being used.
 
 # Using Sensus
 Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]].
