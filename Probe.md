@@ -5,4 +5,22 @@ A Probe collects data from the device. For example, Sensus contains Probes for m
 2. Listening Probe:  These Probes are triggered by a change in state within the underlying device. For example, when a phone call is made, the [[TelephonyProbe]] is provided with information about the phone call. Listening Probes are not active at any time other than when activated by such a state change.
 
 # Sensus Probes
-Sensus defines the following Probes:
+Sensus defines the following Probes, with platform availability indicated in parentheses -- (A)ndroid, (i)OS, and (W)indows Phone:
+* Running applications (A)
+* Text messages (A)
+* Phone calls (A)
+* Bluetooth proximity (A)
+* Light level (A)
+* Sound level (A)
+* Battery level (A)
+* Screen on/off (A)
+* Altitude (A)
+* Compass heading (A)
+* Location (A)
+* Acceleration (A)
+* Speed (A)
+* Cell tower (A)
+* WLAN access point (A)
+* Interactive scripts (A)
+
+Actual availability and reliability of these data types will depend on the actual device being used.
