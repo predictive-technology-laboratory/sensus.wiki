@@ -27,7 +27,7 @@ The process for publishing a release to GitHub and the app stores is described b
 
 # Platform-Neutral Steps
 * Close Visual Studio (Xamarin Studio).
-* Commit all changes to `develop` and push `develop` to GitHub.
+* Commit all changes to `develop` with message "Preparing for [RELVERSION] release." and push `develop` to GitHub.
 * Check out `master`.
 * Merge `develop` into `master`.
 * Push `master` to GitHub.
