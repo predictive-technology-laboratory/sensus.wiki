@@ -13,7 +13,7 @@ To obtain data stored in your Amazon S3 bucket, follow the [Amazon S3 instructio
 We have experimented with the use of Microsoft's Azure cloud infrastructure for storage of Sensus data. This is a feasible solution, but we have not yet determined the best way to transfer data from the remote database to local storage (solutions welcome!).
 
 ### File Local Data Store Only (No Remote Data Store)
-In some situations (e.g., where privacy is a major concern), it might be better to store all Sensus data locally on the participant's device. The tradeoff, of course, is usage of the device's on-board storage, which might be substantial over time. Nonetheless, if remote storage is not possible, then no other alternatives exist.
+In some situations (e.g., where privacy is a major concern), it might be better to store all Sensus data locally on the participant's device. The tradeoff, of course, is usage of the device's on-board storage, which might be substantial over time. Nonetheless, if remote storage is not possible, then no other alternatives exist. To share the data that have accumulated in the Local Data Store, go [[here|LocalDataStore]].
 
 # Using SensusR
 
