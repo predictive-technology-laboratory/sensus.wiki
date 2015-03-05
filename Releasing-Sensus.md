@@ -1,4 +1,4 @@
-**Current release version:**  0.5.0-prerelease
+**Current release version:**  0.6.0-prerelease
 
 **Current minimum Android API level:**  16 (Android Framework 4.1)
 
