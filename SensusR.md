@@ -1,4 +1,4 @@
-SensusR is a package written for the [R Statistical Computing Environment](http://www.r-project.org). The purpose of SensusR is to make ingest, analysis, and visualization of Sensus data more straightforward.
+SensusR is a package written for the [R Statistical Computing Environment](http://www.r-project.org). The purpose of SensusR is to make ingest, analysis, and visualization of Sensus data straightforward.
 
 # Obtaining SensusR
 SensusR is available as a package (named "SensusR") from the CRAN service. After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use.
