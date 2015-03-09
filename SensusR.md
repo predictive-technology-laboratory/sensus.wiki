@@ -3,7 +3,7 @@ SensusR is a package written for the [R Statistical Computing Environment](http:
 # Installing SensusR
 SensusR is available directly through [CRAN](http://cran.r-project.org/web/packages/SensusR/index.html), but you should probably install it via the usual method (`install.packages` on the command line or through the menu system in RStudio). You can also obtain source packages for SensusR directly from the GitHub [repository](https://github.com/MatthewGerber/sensus/tree/master/SensusR/Releases). If you download the source archive, use the following command to install the package:
 
-    install.packages("/Users/msg8u/sensus/SensusR/Releases/SensusR_1.0.tar.gz", repos = NULL, type = "source")
+    install.packages("/path/to/SensusR_1.0.tar.gz", repos = NULL, type = "source")
 
 After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use.
 
