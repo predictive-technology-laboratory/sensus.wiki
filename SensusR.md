@@ -1,7 +1,7 @@
 SensusR is a package written for the [R Statistical Computing Environment](http://www.r-project.org). The purpose of SensusR is to make ingest, analysis, and visualization of Sensus data straightforward.
 
 # Obtaining SensusR
-SensusR is available through CRAN. You can also obtain source packages for SensusR directly from the GitHub [repository](https://github.com/MatthewGerber/sensus/tree/master/SensusR/Releases). After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use.
+SensusR is available through (CRAN)[http://cran.r-project.org/web/packages/SensusR/index.html]. You can also obtain source packages for SensusR directly from the GitHub [repository](https://github.com/MatthewGerber/sensus/tree/master/SensusR/Releases). After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use.
 
 # Obtaining Sensus Data
 The approach to obtaining your Sensus data will depending on how you have configured your [[Protocol]]. In particular, it will depend on your choice of [[Local Data Store]], [[Remote Data Store]], and configuration of each. Below are some common configurations and approaches for downloading the associated Sensus data.
