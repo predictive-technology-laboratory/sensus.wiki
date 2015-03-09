@@ -7,7 +7,7 @@ Sensus has been designed and implemented by researchers at the University of Vir
 The list of data types collected varies across platforms and devices. The current list can be found [here](https://github.com/MatthewGerber/sensus/wiki/Probe#sensus-probes). Availability and reliability of these Probes will depend on the device being used.
 
 # Obtaining Sensus
-Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become an alpha tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]].
+Sensus is currently under development, but an alpha (very early) release is available from the Google Play Store (Android only). To become a tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]].
 
 # Analytics
 The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward. Our goal is to provide end-to-end functionality for data acquisition through analysis and visualization.
