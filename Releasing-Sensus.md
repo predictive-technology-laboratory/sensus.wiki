@@ -1,7 +1,5 @@
 **Current release version:**  0.7.0-prerelease
 
-**Current minimum Android API level:**  16 (Android Framework 4.1)
-
 The process for publishing a release to GitHub and the app stores is described below. In cases where the steps differ between Visual Studio and Xamarin Studio, the latter is described in parentheses.
 
 * Determine the new Sensus release version based on the version at the top of this file and the [Semantic Versioning Guidelines](http://semver.org). Below, we'll refer to this new version as [RELVERSION].
@@ -10,6 +8,7 @@ The process for publishing a release to GitHub and the app stores is described b
 * Open the Sensus solution.
 
 # Android
+**Current minimum Android API level:**  16 (Android Framework 4.1)
 * Ensure that Sensus can be built at the current minimum Android API level. If it cannot be built, add backwards-compatible code to get it to build. See [[Backwards Compatibility]] for details on our approach.
 * Switch the target framework back to the latest Android version, and ensure that the minimum required API level is set as indicated at the top of this document.
 * Switch the Solution Configuration to Release (Project -> Active Configuration -> Release).
