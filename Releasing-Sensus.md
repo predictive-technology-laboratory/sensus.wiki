@@ -16,7 +16,6 @@ The process for publishing a release to GitHub and the app stores is described b
 * Switch the target framework back to the latest Android version, and ensure that the minimum required API level is set as indicated at the top of this document.
 * Right-click on the Sensus.Android project, select Properties (Options), go to Android Manifest (Android Application), and increment "Version number" by 1.
 * Also under Android Manifest (Android Application), set "Version name" to [RELVERSION].
-* In Sensus.Android, Properties, AssemblyInfo.cs, update the "Assembly Version" and "Assembly File Version" to be [RELVERSION]. Note that .NET requires version identifiers in a.b.c.d format, but [RELVERSION] follows Semantic Versioning guidelines (a.b.c-xxxx). To get around this, use a.b.c.0 in AssemblyInfo.cs.
 * Build the Android.Sensus project, run tests, resolve any errors, and test Sensus by deploying to a physical device (not an emulator).
 
 ## iOS
