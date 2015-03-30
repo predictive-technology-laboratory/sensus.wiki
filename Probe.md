@@ -24,3 +24,5 @@ Sensus defines the following Probes, with platform availability indicated in par
 * Interactive scripts (A)
 
 Availability and reliability of these Probes will depend on the device being used.
+
+# Anonymization
