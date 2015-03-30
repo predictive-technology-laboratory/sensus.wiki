@@ -36,12 +36,12 @@ You must first configure an Amazon S3 account. The best strategy is to use the I
     }
 ```
 
-In the above policies, \<BUCKET\> is an arbitrary but unique identifier used by Sensus and the S3 environment to indicate the location of data. Once you have created the two users above and attached to them their respective security policies, create a new S3 bucket named \<BUCKET\>. Also, you must keep note of the Access Key and Secret Key for each of the two users.
+In the above policies, `<BUCKET>` is an arbitrary but unique identifier used by Sensus and the S3 environment to indicate the location of data. Once you have created the two users above and attached to them their respective security policies, create a new S3 bucket named `<BUCKET>`. Also, you must keep note of the Access Key and Secret Key for each of the two users.
 
 # Sensus Configuration
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
 
-* `Bucket`: Bucket into which data should be placed (see \<BUCKET\> above).
+* `Bucket`: Bucket into which data should be placed (see `<BUCKET`> above).
 
 * `Folder`: A logical folder within `Bucket` where data should be placed. This can be empty.
 
