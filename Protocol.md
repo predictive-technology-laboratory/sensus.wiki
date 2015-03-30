@@ -7,3 +7,5 @@ In this walk-through, you will use Sensus to create a new Protocol that collects
 
 # Sharing and Loading a Protocol
 
+# Locking and Unlocking a Protocol
+
