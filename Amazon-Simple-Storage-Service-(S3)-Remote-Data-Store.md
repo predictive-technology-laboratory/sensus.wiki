@@ -50,11 +50,11 @@ In addition to the parameters defined for [[Remote Data Stores|Remote Data Store
 * `Secret Key`:  The Amazon S3 secret key associated with the participant account.
 
 # Downloading Data from Amazon S3
-First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `sensus` and perhaps a folder named `alpha`, you can download all of your Sensus data with the following command:
+First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `sensus` and perhaps a folder named `alpha`, you can download all of your Sensus data with the following command (or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh)):
 
     aws s3 cp --recursive s3://sensus/alpha ./data
 
-This will download all objects under `alpha` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command after the one above:
+This will download all objects under `alpha` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command after the one above (or run [ConcatenateFiles]((or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/ConcatenateFiles.sh)):
 
     find ./data -type f -exec sh -c 'cat {} >> ./all_data; echo >> ./all_data' \;
 
