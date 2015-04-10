@@ -1,4 +1,4 @@
-A Probe collects data from the device. For example, Sensus contains Probes for many of the hardware sensors. Sensus also contains Probes that can prompt the user for information, which is supplied via speech or textual input. There are two high-level Probe types:
+Each Probe collects data of a particular type from the device. Sensus contains Probes for many of the hardware sensors present on many smartphones. Sensus also contains Probes that can prompt the user for information, which the user supplies via speech or textual input. There are two high-level Probe types, differentiated with respect to how they collect data:
 
 1. Polling Probe:  These Probes are triggered at regular intervals. When triggered, these Probes wake up, ask the device (and perhaps the user) for some type of information, and store the resulting information in their data cache.
 
