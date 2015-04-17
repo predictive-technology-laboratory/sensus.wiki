@@ -10,6 +10,6 @@ The Sensus system is made up of the following primary components:
 
 The overall architecture of these and other components is depicted graphically below:
 
-![sensus architecture](https://github.com/MatthewGerber/sensus/blob/master/Architecture.png)
+![sensus architecture](https://github.com/MatthewGerber/sensus/blob/master/Architecture/Slide1.png)
 
 # The Main Screen
