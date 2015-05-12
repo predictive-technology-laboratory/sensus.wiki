@@ -25,7 +25,3 @@ Sensus defines the following Probes, with platform availability indicated in par
 * Facebook data (A / i)
 
 Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used. 
-
-# Anonymization
-
-Sensus provides anonymization controls on a per-probe basis. For example, the [[Location Probe]] emits latitude-longitude coordinates. Each of these values can be anonymized by rounding off decimal places, thereby reducing the precision of the coordinates. For example, 73.438373758 degrees west longitude might become 73.43 degrees, resulting in a precision reduction of approximately 0.72 kilometers.
