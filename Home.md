@@ -17,3 +17,6 @@ Sensus has been developed under the Apache 2.0 license, and you are welcome to c
 * [[Configuring a Development System]]
 * [Issues](https://github.com/MatthewGerber/sensus/issues)
 * [[Releasing Sensus]]
+
+# Support
+Have questions or suggestions? Please send them to uva.ptl@gmail.com.
