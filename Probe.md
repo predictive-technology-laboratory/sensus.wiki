@@ -11,19 +11,20 @@ Sensus defines the following Probes, with platform availability indicated in par
 * Phone calls (A)
 * Bluetooth proximity (A)
 * Light level (A)
-* Sound level (A)
-* Battery level (A)
+* Sound level (A / i)
+* Battery level (A / i)
 * Screen on/off (A)
 * Altitude (A)
-* Compass heading (A)
-* Location (A, i)
-* Acceleration (A)
-* Speed (A, i)
+* Compass heading (A / i)
+* Location (A / i)
+* Acceleration (A / i)
+* Speed (A / i)
 * Cell tower (A)
-* WLAN access point (A)
-* Interactive scripts (A)
+* WLAN access point (A / i)
+* Interactive scripts (A / i)
+* Facebook data (A / i)
 
-Each device manufacturer (e.g., Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used. 
+Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used. 
 
 # Anonymization
 
