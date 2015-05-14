@@ -1,4 +1,9 @@
-Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of data flowing through the device and coordinates the storage of these data locally as well as remotely. Sensus is currently under development, with an early release being available for Android. The iOS and Windows Phone versions of Sensus should be coming along soon(ish).
+# sensus ([noun](http://en.wiktionary.org/wiki/sensus))
+* perception, capability of feeling, ability to perceive
+* a feeling, sentiment
+* (poetic) understanding, reason
+
+Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of data flowing through the device and coordinates the collection, anonymization, and storage of these data locally as well as remotely.
 
 # Target Users
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
@@ -7,7 +12,7 @@ Sensus has been designed and implemented by researchers at the University of Vir
 The list of data types collected varies across platforms and devices. The current list can be found [here](https://github.com/MatthewGerber/sensus/wiki/Probe#sensus-probes). Availability of these data types will depend on the device being used.
 
 # Obtaining Sensus
-Sensus is currently under development, but an early release is available for testing from the Google Play Store (Android only). To become a tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]].
+Sensus is currently under development, but an early release is available for testing from the Google Play Store (Android only). To become a tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]]. The iOS version of Sensus can be compiled from the source code in this repository. The iOS version is not yet available in the iOS App Store.
 
 # Analytics
 The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward. Our goal is to provide end-to-end functionality for data acquisition through analysis and visualization.
