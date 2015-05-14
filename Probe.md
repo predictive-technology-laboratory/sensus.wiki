@@ -15,6 +15,7 @@ Sensus defines the following Probes, with platform availability indicated in par
 * Battery level (A / i)
 * Screen on/off (A)
 * Altitude (A)
+* Point of interest proximity (A / i)
 * Compass heading (A / i)
 * Location (A / i)
 * Acceleration (A / i)
