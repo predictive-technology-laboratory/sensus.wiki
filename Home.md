@@ -11,7 +11,7 @@ Sensus has been designed and implemented by researchers at the University of Vir
 # Data Collection
 The list of data types collected varies across platforms and devices. The current list can be found [here](https://github.com/MatthewGerber/sensus/wiki/Probe#sensus-probes). Availability of these data types will depend on the device being used.
 
-# Obtaining Sensus
+# Obtaining and Using Sensus
 Sensus is currently under development, but an early release is available for testing from the Google Play Store (Android only). To become a tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). We are currently working on an end-user [[manual|Sensus Manual]]. The iOS version of Sensus can be compiled from the source code in this repository. The iOS version is not yet available in the iOS App Store.
 
 # Analytics
