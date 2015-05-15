@@ -1,4 +1,4 @@
-# [Sensus](http://en.wiktionary.org/wiki/sensus) (Latin -- noun)
+# [Sensus](http://en.wiktionary.org/wiki/sensus) (Latin / noun)
 * perception, capability of feeling, ability to perceive
 * a feeling, sentiment
 * (poetic) understanding, reason
