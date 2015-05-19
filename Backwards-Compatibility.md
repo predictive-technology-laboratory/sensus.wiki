@@ -19,5 +19,7 @@ To achieve the above goals, we use a combination of compiler directives and runt
 The `IsInteractive` property on the `PowerManager` class was introduced at API level 20. Thus, it cannot be referenced when compiling against anything less than API level 20. To satisfy goal (1) above, we frequently build Sensus against our presumed minimum compatible API level. The compiler directive in the snippet above allows us to do this while at the same time making use of the newest API features in our deployed apps, which are built against the latest Android framework. The `Build.VERSION.SdkInt` check ensures that, at runtime, Sensus will only use APIs that are actually installed on the device. This achieves goal (2) above. Together, this approach maximizes compile-time errors (giving us a chance to fix them before deployment) and minimizes runtime errors.
 
 ## iOS
+At this point, we do not have specific guidelines on backwards compatibility for iOS.
 
 ## Windows Phone
+At this point, we do not have specific guidelines on backwards compatibility for Windows Phone.
