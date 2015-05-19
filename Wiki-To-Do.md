@@ -5,3 +5,4 @@
 * [[Protocol]]
 * [[Sensus Manual]]
 * [[SensusR]]
+* [[Releasing Sensus]]
