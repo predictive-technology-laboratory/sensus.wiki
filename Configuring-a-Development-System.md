@@ -12,7 +12,7 @@ See the Xamarin documentation for additional information on these requirements.
 # Setup
 After installing Xamarin (targeting Xamarin Studio or Visual Studio), it should suffice to grab the latest updates, install the required packages and components, and build the Sensus solution.
 
-# Common Build/Deployment Problems
+# Common Problems
 
 ## Android
 
