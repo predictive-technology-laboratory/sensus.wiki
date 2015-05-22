@@ -13,4 +13,4 @@ The overall architecture of these and other components is depicted graphically b
 ![sensus architecture](https://github.com/MatthewGerber/sensus/blob/master/Architecture/Slide1.png)
 
 # The Main Screen
-![main screen](https://raw.githubusercontent.com/MatthewGerber/sensus/develop/Screenshots/Android/main_screen.png)
+<img src="https://raw.githubusercontent.com/MatthewGerber/sensus/develop/Screenshots/Android/main_screen.png" width="200" align="middle" vspace="10px">
