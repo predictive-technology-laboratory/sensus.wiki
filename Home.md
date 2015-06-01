@@ -3,7 +3,7 @@
 * a feeling, sentiment
 * (poetic) understanding, reason
 
-Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of data flowing through the device and coordinates the collection, anonymization, and storage of these data locally as well as remotely.
+Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of data flowing through the device, interacts with the user to solicit information, and coordinates the collection, anonymization, and storage of these data locally as well as remotely.
 
 # Target Users
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
