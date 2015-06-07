@@ -33,6 +33,6 @@ By decorating the `Enabled` property with the `OnOffUiProperty`, the UI for all 
 
 <img src="https://raw.githubusercontent.com/MatthewGerber/sensus/master/Screenshots/Android/battery_probe.png" width="300" align="middle" vspace="10px">
 
-Many other classes contain similar decorations on their properties, and the associated pages are rendered in a similar fashion.
+Many other classes contain similar decorations on their properties, and the associated pages are rendered in a similar fashion. The names on classes within [Sensus UI](https://github.com/MatthewGerber/sensus/tree/master/SensusUI) should be self-explanatory:  the [`ProbesPage`](https://github.com/MatthewGerber/sensus/blob/master/SensusUI/ProbesPage.cs) class displays a list of Probes, and the [`ProbePage`](https://github.com/MatthewGerber/sensus/blob/master/SensusUI/ProbePage.cs) displays a single Probe. Similar patterns hold for other pages.
 
 
