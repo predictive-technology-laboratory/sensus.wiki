@@ -9,7 +9,7 @@ The following sections and pages introduce the architecture of Sensus from a sou
 # Overall Organization
 The overall organization of the Sensus codebase is shown below:
 
-![sensus architecture](https://github.com/MatthewGerber/sensus/blob/master/Architecture/Source.png)
+![source architecture](https://github.com/MatthewGerber/sensus/blob/master/Architecture/Source.png)
 
 At the bottom layer are two projects, `SensusService` and `SensusUI`. If you are familiar with the model-view (MV) and model-view-controller (MVC) paradigms, you can think of `SensusService` as containing model classes and `SensusUI` as containing view classes. All UI implementations should reside in `SensusUI`. Everything else should reside in `SensusService`. These two projects form a shared foundation for all Sensus deployments. They are incorporated into upper layers through the (Shared Project)[http://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/sharing_code_options/#Shared_Projects] mechanism. For example, when you compile the `Sensus.Android` project, you automatically pull in the `SensusService` and `SensusUI` projects. The same thing happens when you compile the `Sensus.iOS` and `Sensus.WinPhone` projects. These compilations produce native Android, iOS, and Windows Phone binaries, respectively.
 
