@@ -17,6 +17,22 @@ Whenever possible, Sensus functionality is pushed into the `SensusService` and `
 
 Of course, we cannot implement everything within the `SensusService` and `SensusUI` projects. This is due to platform-specific APIs for things like hardware sensors (e.g., the accelerometer) and certain UI elements (e.g., dialogs). In these situations, we must implement functionality once for Android, once for iOS, and once for Windows Phone. In our experience, the balance between implementations in the shared layer versus implementations in the platform-specific layer weighs heavily in favor of the shared layer. Read the Xamarin documentation on [Platform Divergence](http://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/part_4_-_platform_divergence_abstraction_divergent_implementation) for more information.
 
-# The Central Sensus Object:  `SensusServiceHelper`
+# The Central `SensusService` Object:  `SensusServiceHelper`
 The [`SensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/SensusService/SensusServiceHelper.cs) class is implemented as a singleton, and this singleton object coordinates the execution of Sensus. It keeps track of all Protocols and their associated objects, and it contains a number of abstract properties and method. These abstract members are overridden in platform-specific versions ([`AndroidSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.Android/AndroidSensusServiceHelper.cs), [`iOSSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.iOS/iOSSensusServiceHelper.cs), and [`WinPhoneSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.WinPhone/WinPhoneSensusServiceHelper.cs)) to realize the full Sensus execution flow for the three platforms.
+
+# The Cross-Platform Sensus UI
+The [Sensus UI](https://github.com/MatthewGerber/sensus/tree/master/SensusUI) relies primarily on standard elements:  labels, text boxes, and scrollable lists. Because of this, we are able to use [Xamarin Forms](http://xamarin.com/forms) for all of our UI implementation work. Instead of using Xamarin Forms XAML, we have opted to generate the entire Sensus UI programmatically. For example, consider the following snippet from the [Probe](https://github.com/MatthewGerber/sensus/blob/master/SensusService/Probes/Probe.cs) class: 
+
+    [OnOffUiProperty("Enabled:", true, 2)]
+    public bool Enabled
+    {
+        ...
+    }
+
+By decorating the `Enabled` property with the `OnOffUiProperty`, the UI for all Probes will be programmatically rendered as follows (notice the `Enabled` toggle, which is programmatically rendered from the above attribute):
+
+<img src="https://raw.githubusercontent.com/MatthewGerber/sensus/master/Screenshots/Android/battery_probe.png" width="300" align="middle" vspace="10px">
+
+Many other classes contain similar decorations on their properties, and the associated pages are rendered in a similar fashion.
+
 
