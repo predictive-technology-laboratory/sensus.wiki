@@ -17,6 +17,11 @@ Whenever possible, Sensus functionality is pushed into the `SensusService` and `
 
 Of course, we cannot implement everything within the `SensusService` and `SensusUI` projects. This is due to platform-specific APIs for things like hardware sensors (e.g., the accelerometer) and certain UI elements (e.g., dialogs). In these situations, we must implement functionality once for Android, once for iOS, and once for Windows Phone. In our experience, the balance between implementations in the shared layer versus implementations in the platform-specific layer weighs heavily in favor of the shared layer. Read the Xamarin documentation on [Platform Divergence](http://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/part_4_-_platform_divergence_abstraction_divergent_implementation) for more information.
 
+# Class Diagrams
+Upon each release of Sensus, we generate a class diagram for each platform:
+* [Android](https://raw.githubusercontent.com/MatthewGerber/sensus/master/Sensus.Android/AndroidClassDiagram.png)
+* [iOS](https://raw.githubusercontent.com/MatthewGerber/sensus/master/Sensus.iOS/iOSClassDiagram.png)
+
 # The Central `SensusService` Object:  `SensusServiceHelper`
 The [`SensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/SensusService/SensusServiceHelper.cs) class is implemented as a singleton, and this singleton object coordinates the execution of Sensus. It keeps track of all Protocols and their associated objects, and it contains a number of abstract properties and method. These abstract members are overridden in platform-specific versions ([`AndroidSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.Android/AndroidSensusServiceHelper.cs), [`iOSSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.iOS/iOSSensusServiceHelper.cs), and [`WinPhoneSensusServiceHelper`](https://github.com/MatthewGerber/sensus/blob/master/Sensus.WinPhone/WinPhoneSensusServiceHelper.cs)) to realize the full Sensus execution flow for the three platforms.
 
