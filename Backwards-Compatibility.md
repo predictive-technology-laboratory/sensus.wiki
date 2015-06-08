@@ -7,7 +7,7 @@ We have the following goals:
 
 2. Sensus should run with no errors on any version of the Android framework that is greater than or equal to the minimum. 
 
-To achieve the above goals, we use a combination of compiler directives and runtime checks on the Android API. An example is the [`AndroidScreenProbe`](https://github.com/MatthewGerber/sensus/blob/develop/Sensus.Android/Probes/Device/AndroidScreenProbe.cs) class, a snippet of which is shown below:
+To achieve the above goals, we use a combination of compiler directives and runtime checks on the Android API. An example is the [`AndroidScreenProbe`](https://github.com/predictive-technology-laboratory/sensus/blob/develop/Sensus.Android/Probes/Device/AndroidScreenProbe.cs) class, a snippet of which is shown below:
 
     #if __ANDROID_20__
     if (Build.VERSION.SdkInt >= BuildVersionCodes.Lollipop)
