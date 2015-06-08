@@ -5,4 +5,5 @@
 * [[Protocol]]
 * [[Sensus Manual]]
 * [[SensusR]]
+* [[Source Code Architecture]]
 * [[Releasing Sensus]]
