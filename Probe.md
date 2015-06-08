@@ -5,24 +5,24 @@ Each Probe collects data of a particular type from the device. Sensus contains P
 2. Listening Probe:  These Probes are triggered by a change in state within the underlying device. For example, when a phone call is made, the [[Telephony Probe]] is provided with information about the phone call. Listening Probes are not active at any time other than when activated by such a state change.
 
 # Sensus Probes
-Sensus defines the following Probes, with platform availability indicated in parentheses -- (A)ndroid, (i)OS, and (W)indows Phone:
-* Running applications (A)
-* Text messages (A)
-* Phone calls (A)
-* Bluetooth proximity (A)
-* Light level (A)
-* Sound level (A / i)
-* Battery level (A / i)
-* Screen on/off (A)
-* Altitude (A)
-* Point of interest proximity (A / i)
-* Compass heading (A / i)
-* Location (A / i)
-* Acceleration (A / i)
-* Speed (A / i)
-* Cell tower (A)
-* WLAN access point (A / i)
-* Interactive scripts (A / i)
-* Facebook data (A / i)
+Sensus defines the following Probes, with platform availability indicated in parentheses:
+* Running applications (Android)
+* Text messages (Android)
+* Phone calls (Android)
+* Bluetooth proximity (Android)
+* Light level (Android)
+* Sound level (Android, iOS)
+* Battery level (Android, iOS)
+* Screen on/off (Android, iOS)
+* Altitude (Android, iOS)
+* Point of interest proximity (Android, iOS)
+* Compass heading (Android, iOS)
+* Location (Android, iOS)
+* Acceleration (Android, iOS)
+* Speed (Android, iOS)
+* Cell tower (Android)
+* WLAN access point (Android, iOS)
+* Interactive scripts (Android, iOS)
+* Facebook data (Android, iOS)
 
 Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used. 
