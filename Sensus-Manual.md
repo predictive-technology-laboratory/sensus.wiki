@@ -13,4 +13,4 @@ The overall architecture of these and other components is depicted graphically b
 ![sensus architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Architecture/Conceptual.png)
 
 # The Main Screen
-<img src="https://raw.githubusercontent.com/predictive-technology-laboratory/sensus/master/Screenshots/Android/main_screen.png" width="300" align="middle" vspace="10px">
+<img src="https://raw.githubusercontent.com/predictive-technology-laboratory/sensus/master/Sensus.Android/Screenshots/main_screen.png" width="300" align="middle" vspace="10px">
