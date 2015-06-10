@@ -36,7 +36,6 @@ The [Sensus UI](https://github.com/predictive-technology-laboratory/sensus/tree/
 
 By decorating the `Enabled` property with the `OnOffUiProperty`, the UI for all Probes will be programmatically rendered as follows (notice the `Enabled` toggle, which is programmatically rendered from the above attribute):
 
-<img src="https://raw.githubusercontent.com/predictive-technology-laboratory/sensus/master/Screenshots/Android/battery_probe.png" width="300" align="middle" vspace="10px">
+<img src="https://raw.githubusercontent.com/predictive-technology-laboratory/sensus/master/Sensus.Android/Screenshots/battery_probe.png" width="300" align="middle" vspace="10px">
 
 Many other classes contain similar decorations on their properties, and the associated pages are rendered in a similar fashion. The names on classes within [Sensus UI](https://github.com/predictive-technology-laboratory/sensus/tree/master/SensusUI) should be self-explanatory:  the [`ProbesPage`](https://github.com/predictive-technology-laboratory/sensus/blob/master/SensusUI/ProbesPage.cs) class displays a list of Probes, and the [`ProbePage`](https://github.com/MatthewGerber/sensus/blob/master/SensusUI/ProbePage.cs) displays a single Probe. Similar patterns hold for other pages.
-
