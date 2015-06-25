@@ -7,3 +7,4 @@
 * [[SensusR]]
 * [[Source Code Architecture]]
 * [[Releasing Sensus]]
+* Add examples to Development guide on how to programmatically prompt user for information.
