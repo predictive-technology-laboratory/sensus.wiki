@@ -10,7 +10,7 @@ Developing Sensus requires the following:
 See the Xamarin documentation for additional information on these requirements.
 
 # Setup
-After installing Xamarin (targeting Xamarin Studio or Visual Studio), you should open Xamarin/Visual Studio and grab any remaining updates for the environment. Next, clone the Sensus repository to your local machine and open the Sensus solution within Xamarin/Visual Studio. The IDE should automatically restore the packages and components required for the solution, and you should be able to build the solution.
+After installing Xamarin (targeting Xamarin Studio or Visual Studio), you should open Xamarin/Visual Studio and grab any remaining updates for the environment. Next, [fork](https://github.com/predictive-technology-laboratory/sensus#fork-destination-box) the official Sensus repository to your personal GitHub account and then clone the Sensus repository in your personal GitHub account to your local machine. Next, open the Sensus solution within Xamarin/Visual Studio. The IDE should automatically restore the packages and components required for the solution, and you should be able to build the solution.
 
 After things are compiling properly, head on over to [[Source Code Architecture]] to learn more.
 
