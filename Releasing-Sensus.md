@@ -18,8 +18,14 @@ The process for publishing a release to GitHub and the app stores is described b
 * Run `ReleaseAndroidSensus.sh` from within the Sensus.Android directory.
 * Publish the signed APK (in `bin/Release`) to Google Play.
 
-# iOS
-* Under construction...
+# iOS 
+* Set the Version to [RELVERSION] under Build -> iOS Application.
+* Set the build configuration to Release | iPhone.
+* Set the encryption key.
+* From the Build menu, select Archive for Publishing.
+* Select the new archive and then select Sign and Distribute, and save to disk.
+* Reset the encryption key.
+* Publish IPA file for ad-hoc distribution.
 
 # Windows Phone
 * Under construction... 
