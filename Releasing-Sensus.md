@@ -19,6 +19,7 @@ The process for publishing a release to GitHub and the app stores is described b
 * Publish the signed APK (in `bin/Release`) to Google Play.
 
 # iOS 
+* Check out the release tag created for the Android version of Sensus (see above for steps).
 * Set the Version to [RELVERSION] under Build -> iOS Application.
 * Set the build configuration to Release | iPhone.
 * Set the encryption key.
