@@ -26,6 +26,7 @@ The process for publishing a release to GitHub and the app stores is described b
 * From the Build menu, select Archive for Publishing.
 * Select the new archive and then select Sign and Distribute, and save to disk.
 * Reset the encryption key.
+* Commit all changes to master and develop branches:  `git stash && git checkout master && git stash pop && git commit -a -m "Created iOS v[RELVERSION]" && git checkout develop && git merge master && git push`
 * Publish IPA file for ad-hoc distribution.
 
 # Windows Phone
