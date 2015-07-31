@@ -1,4 +1,5 @@
 * Screenshots for everything
+* [[Development Guidelines]]
 * [[Anonymization|Probe]]
 * [[Backwards Compatibility]]
 * [[Probes|Probe]] (one page per probe)
