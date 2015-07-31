@@ -16,7 +16,6 @@ The process for publishing a release to GitHub and the app stores is described b
 * Regenerate AndroidClassDiagram.png (requires Visual Studio).
 * Close Visual (Xamarin) Studio.
 * Run `ReleaseAndroidSensus.sh` from within the Sensus.Android directory.
-* Publish the signed APK (in `bin/Release`) to Google Play.
 
 # iOS 
 * Check out the release tag created for the Android version of Sensus (see above for steps).
