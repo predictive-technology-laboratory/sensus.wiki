@@ -20,11 +20,11 @@ The process for publishing a release to GitHub and the app stores is described b
 # iOS 
 * Check out the release tag created for the Android version of Sensus (see above for steps).
 * Set the Version to [RELVERSION] under Build -> iOS Application.
-* Set the encryption key.
+* Set the encryption and Xamarin Insights keys.
 * Set the build configuration to Release | iPhone.
 * From the Build menu, select Archive for Publishing.
 * Select the new archive and then select Sign and Distribute, and save to disk.
-* Reset the encryption key.
+* Reset the encryption and Xamarin Insights keys.
 * Commit all changes to master and develop branches:  `git stash && git checkout master && git stash pop && git commit -a -m "Created iOS v[RELVERSION]" && git checkout develop && git merge master && git push`
 * Publish IPA file for ad-hoc distribution.
 
