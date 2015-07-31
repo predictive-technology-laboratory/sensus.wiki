@@ -1,4 +1,4 @@
-**Current release version:**  2.0.1
+**Current release version:**  2.1.0
 
 The process for publishing a release to GitHub and the app stores is described below. In cases where the steps differ between Visual Studio and Xamarin Studio, the latter is described in parentheses.
 
