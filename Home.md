@@ -9,7 +9,7 @@ Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile c
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl); however, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # Obtaining and Using Sensus
-Sensus is currently under development, but an early release is available for testing from the Google Play Store (Android only). To become a tester, please visit our [Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing). The iOS version of Sensus can be compiled from the source code in this repository. The iOS version is not yet available in the iOS App Store. We have not yet started the Windows Phone version.
+Sensus is available for Android from the Google Play Store. The iOS version of Sensus is not in the iOS App Store, but it can be compiled from the source code in this repository. We have not yet started developing the Windows Phone version of Sensus.
 
 We are developing an end-user [[manual|Sensus Manual]].
 
