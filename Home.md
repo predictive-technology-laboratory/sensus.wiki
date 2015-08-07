@@ -1,7 +1,4 @@
-# [Sensus](http://en.wiktionary.org/wiki/sensus) (Latin / noun)
-* perception, capability of feeling, ability to perceive
-* a feeling, sentiment
-* (poetic) understanding, reason
+![Sensus Banner](https://github.com/predictive-technology-laboratory/sensus/blob/develop/Sensus.Android/Resources/app-store/Sensus-feature-graphic.png)
 
 Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of information flowing through the device, interacts with the user to solicit information, and coordinates the collection, anonymization, and storage of this information locally as well as remotely.
 
