@@ -1,7 +1,7 @@
 The Amazon S3 Remote Data Store allows Sensus to upload data from the device to Amazon's Simple Storage Service (S3).
 
 # Prerequisites
-The Amazon S3 Remote Data Store uses Amazon Cognito to connect to the S3 service. Specifically, Sensus connects to a Cognito identity pool, which then assumes an Amazon IAM role with permission to put objects into an S3 bucket. We provide [a shell script](https://github.com/predictive-technology-laboratory/sensus/blob/develop/Scripts/ConfigureAwsForExperiment.sh) to get all of this up and running quickly. Run this script as follows:
+The Amazon S3 Remote Data Store uses Amazon Cognito to connect to the S3 service. Specifically, Sensus connects to a Cognito identity pool, which then assumes an Amazon IAM role with permission to put objects into an S3 bucket. We provide [a shell script](https://github.com/predictive-technology-laboratory/sensus/blob/master/Scripts/ConfigureAwsForExperiment.sh) to get all of this up and running quickly. Run this script as follows:
 
     ./ConfigureAwsForExperiment.sh E1
 
