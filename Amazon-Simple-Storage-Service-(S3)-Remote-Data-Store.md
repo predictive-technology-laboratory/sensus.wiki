@@ -10,11 +10,11 @@ where `E1` is an identifier for the experiment you are designing (alphanumeric c
 # Sensus Configuration
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
 
-* `Bucket`: Bucket into which data should be placed. Should start with the bucket name.
+* `Bucket`: Bucket into which data should be placed (output by the setup script above). Should start with the bucket name (everything after the final colon).
 
 * `Folder`: A logical folder within `Bucket` where data should be placed. This can be empty.
 
-* `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above.
+* `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above).
 
 # Downloading Data from Amazon S3
 First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `sensus` and perhaps a folder named `experiment`, you can download all of your Sensus data with the following command (or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh)):
