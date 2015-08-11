@@ -25,5 +25,7 @@ Sensus defines the following Probes, with platform availability indicated in par
 * Interactive scripts (Android, iOS)
 * Facebook data (Android, iOS)
 
-Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used. 
+Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used.
+
+Privacy and anonymization are described [[here|Privacy and Anonymization]].
 
