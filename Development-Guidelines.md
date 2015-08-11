@@ -69,4 +69,11 @@ Some miscellaneous conventions
 * Use grammatically appropriate variable names. For example, a list of `string` objects representing names should be declared as `List<string> names`, and the associated `foreach` statement should be `foreach(string name in names)`.
 
 # Contributing via GitHub
-If you wish to contribute code to the Sensus repository, please create an issue describing the nature of the contribution. One of the repository administrators will create a new branch for you. Fetch this branch to your local machine and do all of your work on it. When you are ready, push this branch to your personal GitHub fork of Sensus and then create a pull request from your GitHub branch to the main Sensus branch. Add a comment to the associated issue indicating that your pull request is ready to be reviewed.
+If you wish to contribute code to the Sensus repository:
+
+1. Create an issue describing the nature of the contribution.
+1. One of the repository administrators will create a new branch for you for your work.
+1. Fetch this branch to your local machine and do all of your work on it.
+1. When you are ready, push this branch to your personal GitHub fork of Sensus.
+1. Create a pull request from your GitHub branch to the main Sensus branch.
+1. Add a comment to the associated issue indicating that your pull request is ready to be reviewed.
