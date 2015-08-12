@@ -9,7 +9,7 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Facebook data|Facebook Probe]] (Android, iOS)
 * [[Running applications|Running Applications Probe]] (Android)
 * [[Text messages|Text Messages Probe]] (Android)
-* [[Phone calls|Telephony Probe]] (Android)
+* [[Phone calls|Telephony Probe]] (Android, iOS)
 * [[Bluetooth proximity|Bluetooth Probe]] (Android)
 * [[Light level|Light Probe]] (Android)
 * [[Sound level|Sound Probe]] (Android, iOS)
