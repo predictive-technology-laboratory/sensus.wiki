@@ -24,7 +24,6 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Cell tower|Cell Tower Probe]] (Android)
 * [[WLAN access point|WLAN Probe]] (Android, iOS)
 * [[Interactive scripts|Script Probe]] (Android, iOS)
-* [[Facebook data|Facebook Probe]] (Android, iOS)
 
 Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used.
 
