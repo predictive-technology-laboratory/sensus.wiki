@@ -7,6 +7,6 @@ The process for publishing a release to GitHub and the app stores is described b
 * For iOS...
   * Regenerate iOSClassDiagram.png (requires Visual Studio).
 * Close Visual (Xamarin) Studio.
-* Run `ReleaseSensus.sh` from within the root Sensus directory. Determine the new Sensus release version based on the [latest release version](https://github.com/predictive-technology-laboratory/sensus/releases) and [subsequent changes](https://github.com/predictive-technology-laboratory/sensus/compare/master...develop), following [Semantic Versioning Guidelines](http://semver.org).
+* Run `ReleaseSensus.sh` from within the root Sensus directory on the branch you wish to release from. Determine the new Sensus release version based on the [latest release version](https://github.com/predictive-technology-laboratory/sensus/releases) and [subsequent changes](https://github.com/predictive-technology-laboratory/sensus/compare/master...), following [Semantic Versioning Guidelines](http://semver.org).
   * The release script will upload the Android APK to the beta track of Google Play.
   * The release script will compile the iOS IPA into `Sensus.iOS/bin/iPhone/Release`.
