@@ -77,3 +77,6 @@ If you wish to contribute code to the Sensus repository:
 1. When you are ready, push this branch to your personal GitHub fork of Sensus.
 1. Create a pull request from your GitHub branch to the main Sensus branch.
 1. Add a comment to the associated issue indicating that your pull request is ready to be reviewed.
+
+Some important guidelines while developing:
+* Do not update packages while you work. Such changes will often create conflicts with other developers.
