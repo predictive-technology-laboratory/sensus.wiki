@@ -12,9 +12,14 @@ The process for publishing a release to GitHub and the app stores is described b
   * The release script will compile the iOS IPA into `Sensus.iOS/bin/iPhone/Release`.
 
 # Releasing During An Experiment
-While an experiment is running, the only releases allowed are those involving backward-compatible enhancements and backward-compatible bug fixes, where backward-compatible means that the current experimental Protocol can be run on the newly released version without modification. To add these backward-compatible changes:
+While an experiment is running, the only releases allowed are those involving backward-compatible enhancements and backward-compatible bug fixes, where backward-compatible means that the current experimental Protocol can be run on the newly released version without modification. If the `develop` branch has not accumulated any backward-incompatible commits since the experiment was started:
 
-1. Commit the changes to the `develop` branch.
-1. Create new branch based on the release used in the experiment that is currently running.
-1. `git cherry-pick` the backward-compatible commit(s) from `develop` into the new branch.
-1. Run `ReleaseSensus.sh` from the new branch.
+1. Commit changes to the `develop` branch.
+1. Run `ReleaseSensus.sh` from the `develop` branch.
+
+If the `develop` branch has accumulated backward-incompatible commits since the experiment was started:
+
+1. If this is the first such release, create a new branch based on the commit used to start the current experiment. Call this `experiment-branch`.
+1. Commit changes to the `develop` branch.
+1. `git cherry-pick` the backward-compatible commit(s) from `develop` into `experiment-branch`.
+1. Run `ReleaseSensus.sh` from `experiment-branch`.
