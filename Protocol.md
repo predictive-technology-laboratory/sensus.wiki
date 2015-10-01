@@ -40,6 +40,10 @@ As we can see, this Probe is currently disabled. We can change that setting usin
 Now that we have created a new Protocol, and enabled the required Probes, we just need to configure our [Data Store](https://github.com/predictive-technology-laboratory/sensus/wiki/Data-Store), and finally run the Protocol.
 
 # Starting and Stopping a Protocol
+With our Protocol configured, we can go ahead and start it. This can be done on selecting the 'Start' option.
+
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/NP%20Options.png" width="150" align="middle" vspace="10px">
+
 
 # Sharing and Loading a Protocol
 
