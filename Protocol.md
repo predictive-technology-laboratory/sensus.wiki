@@ -12,7 +12,7 @@ Let us start by opening Sensus. The first screen that would appear looks like th
 </p>
 
  
-The user interface is intuitive. To create a new Protocol, tap on Protocol, and then tap on the plus sign located at the top-right corner.
+The user interface is intuitive. To create a new Protocol, tap on Protocols, and then tap on the plus sign located at the top-right corner.
 
 <p align="center">
 <img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Make%20NP.png" width="150" align="middle" vspace="10px">
@@ -26,7 +26,9 @@ The following screen should show up.
 
 On tapping on 'New Protocol', a list of options will appear. Select the 'Edit' option. 
 
+<p align="center">
 <img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/NP%20Options.png" width="150" align="middle" vspace="10px">
+</p>
 
 The screen that would show up, will reveal the variety of ways in which the Protocol can be configured. Let us begin by renaming it to ProtocolWiki, simply by typing into the box.
 
