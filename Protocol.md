@@ -6,28 +6,28 @@ In this walk-through, you will use Sensus to create a new Protocol that collects
 After installation, most of the instructions for creating and running a Protocol are common for Android and iOS users.
 
 Let us start by opening Sensus. The first screen that would appear looks like this:
-![Sensus Home Screen](https://drive.google.com/file/d/0B3xuIZOBVYRvYS1EcG5TakxVTjQ/view?usp=sharing)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Home%20Screen.png" width="300" align="middle" vspace="10px">
  
 The user interface is intuitive. To create a new Protocol, tap on Protocol, and then tap on the plus sign located at the top-right corner.
-![To make a new Protocol](https://drive.google.com/open?id=0B3xuIZOBVYRvLTJQODFZaE1UNUU)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Make%20NP.png" width="300" align="middle" vspace="10px">
 
 The following screen should show up. 
-![New Protocol](https://drive.google.com/open?id=0B3xuIZOBVYRvdGxrNWhpM2xXTHc)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Make%20NP2.png" width="300" align="middle" vspace="10px">
 
 On tapping on 'New Protocol', a list of options will appear. Select the 'Edit' option. 
-![Options](https://drive.google.com/open?id=0B3xuIZOBVYRvS2VMLTh2cVN6Zms)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/NP%20Options.png" width="300" align="middle" vspace="10px">
 
 The screen that would show up, will reveal the variety of ways in which the Protocol can be configured. Let us begin by renaming it to ProtocolWiki, simply by typing into the box.
-![Edit Protocol Page](https://drive.google.com/open?id=0B3xuIZOBVYRvVjY4dklWc0wwQ3c)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Edit%20NP.png" width="300" align="middle" vspace="10px">
 
 We now move on to the tab labelled 'Probes'. A [Probe](https://github.com/predictive-technology-laboratory/sensus/wiki/Probe), when enabled, allows information of a particular type to be collected from the device, using hardware sensors or user inputs. On tapping the tab, the screen shown below appears:
-<img src="https://github.com/trishalaneeraj/sensus/blob/develop/Sensus.Android/Screenshots/probes.png" width="300" align="middle" vspace="10px">
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/All%20Probes.png" width="300" align="middle" vspace="10px">
 
 The red font colour implies that those Probes are not enabled, while green implies enabled. We will go ahead and tap on 'Compass' first.
-![](https://drive.google.com/open?id=0B3xuIZOBVYRvYXIzZU5JUDZLNzA)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Compass%20edit.png" width="300" align="middle" vspace="10px">
 
 As we can see, this Probe is currently disabled. We can change that setting using a simple tap. Similarly, the Location Probe can be enabled.
-![](https://drive.google.com/open?id=0B3xuIZOBVYRveDAtSGplejdncTg)
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Location%20Edit.png" width="300" align="middle" vspace="10px">
 
 Now that we have created a new Protocol, and enabled the required Probes, we just need to configure our [Data Store](https://github.com/predictive-technology-laboratory/sensus/wiki/Data-Store), and finally run the Protocol.
 
