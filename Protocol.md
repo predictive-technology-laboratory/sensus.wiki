@@ -6,8 +6,6 @@ In this walk-through, you will use Sensus to create a new Protocol that collects
 After installation, most of the instructions for creating and running a Protocol are common for Android and iOS users.
 
 Let us start by opening Sensus. The first screen that would appear looks like this:
-![](https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Home%20Screen.png)
-
 
 <img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Home%20Screen.png" width="300" align="middle" vspace="10px">
  
