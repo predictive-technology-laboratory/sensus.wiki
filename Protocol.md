@@ -21,7 +21,7 @@ The screen that would show up, will reveal the variety of ways in which the Prot
 ![Edit Protocol Page](https://drive.google.com/open?id=0B3xuIZOBVYRvVjY4dklWc0wwQ3c)
 
 We now move on to the tab labelled 'Probes'. A [Probe](https://github.com/predictive-technology-laboratory/sensus/wiki/Probe), when enabled, allows information of a particular type to be collected from the device, using hardware sensors or user inputs. On tapping the tab, the screen shown below appears:
-![Probe Page](https://drive.google.com/open?id=0B3xuIZOBVYRvS2VMLTh2cVN6Zms)  
+<img src="https://github.com/trishalaneeraj/sensus/blob/develop/Sensus.Android/Screenshots/probes.png" width="300" align="middle" vspace="10px">
 
 The red font colour implies that those Probes are not enabled, while green implies enabled. We will go ahead and tap on 'Compass' first.
 ![](https://drive.google.com/open?id=0B3xuIZOBVYRvYXIzZU5JUDZLNzA)
