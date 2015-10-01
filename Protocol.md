@@ -7,7 +7,10 @@ After installation, most of the instructions for creating and running a Protocol
 
 Let us start by opening Sensus. The first screen that would appear looks like this:
 
+<p align="center">
 <img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Home%20Screen.png" width="150" align="center" vspace="10px">
+</p>
+
  
 The user interface is intuitive. To create a new Protocol, tap on Protocol, and then tap on the plus sign located at the top-right corner.
 
