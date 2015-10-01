@@ -63,6 +63,13 @@ With our Protocol configured, we can go ahead and start it. This can be done on 
 <img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/NP%20Options.png" width="150" align="middle" vspace="10px">
 </p>
 
+A consent form would show up, and you would be expected to type in the 4-digit number.
+<p align="center">
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/consent.png" width="150" align="middle" vspace="10px">
+</p>
+
+Our Protocol will start.
+
 # Sharing and Loading a Protocol
 
 # Locking and Unlocking a Protocol
