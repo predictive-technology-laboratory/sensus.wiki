@@ -35,7 +35,7 @@ The red font colour implies that those Probes are not enabled, while green impli
 
 As we can see, this Probe is currently disabled. We can change that setting using a simple tap. Similarly, the Location Probe can be enabled.
 
-<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Location%20Edit.png" width="150" align="middle" align="center" vspace="10px">
+<img src="https://github.com/trishalaneeraj/sensus/blob/master/Screenshots_for_Wiki/Location%20Edit.png" width="150" align="middle" vspace="10px">
 
 Now that we have created a new Protocol, and enabled the required Probes, we just need to configure our [Data Store](https://github.com/predictive-technology-laboratory/sensus/wiki/Data-Store), and finally run the Protocol.
 
