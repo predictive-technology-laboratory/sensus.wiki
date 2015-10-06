@@ -10,7 +10,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Store Data`:  Whether the Probe should store the data it collects. This might be turned off if the Probe is used to trigger [[scripts|Script Probe]] but the probed data are not needed.
 
 # Anonymization
-All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following fields and anonymizers:
+All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following fields and [[anonymizers|Privacy and Anonymization#anonymization]]:
 
 * `Device ID`:  An identifier that is unique to the particular device running Sensus. Anonymizers:  `Omit` and `Hash`.
 * `Timestamp`:  Date and time at which a data element from the Probe was read. Anonymizers:  `Omit` and `Anonymous Timeline`.
