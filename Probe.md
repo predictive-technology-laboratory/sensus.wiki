@@ -4,6 +4,12 @@ Each Probe collects data of a particular type from the device. Sensus contains P
 
 2. [[Listening Probe]]:  These Probes are triggered by a change in state within the underlying device. For example, when an accelerometer reading is emitted the [[Accelerometer Probe]] is provided with information about device movement in each direction. Listening Probes are not active at any time other than when activated by such a state change.
 
+# Configuration
+All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following parameters:
+
+* `Enabled`:  Whether the probe is enabled.
+* `Store Data`:  Whether the probe should store the data it collects. This might be turned off if the probe is used to trigger [[scripts|Script Probe]] but the probed data is not needed.
+
 # Sensus Probes
 Sensus defines the following Probes, with platform availability indicated in parentheses:
 * [[Facebook data|Facebook Probe]] (Android, iOS)
