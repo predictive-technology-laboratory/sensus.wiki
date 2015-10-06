@@ -7,7 +7,7 @@ Each Probe collects data of a particular type from the device. Sensus contains P
 All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following parameters:
 
 * `Enabled`:  Whether the probe is enabled.
-* `Store Data`:  Whether the probe should store the data it collects. This might be turned off if the probe is used to trigger [[scripts|Script Probe]] but the probed data is not needed.
+* `Store Data`:  Whether the Probe should store the data it collects. This might be turned off if the Probe is used to trigger [[scripts|Script Probe]] but the probed data is not needed.
 
 # Sensus Probes
 Sensus defines the following Probes, with platform availability indicated in parentheses:
