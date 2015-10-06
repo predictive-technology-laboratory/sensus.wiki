@@ -7,7 +7,7 @@ The Amazon S3 Remote Data Store uses Amazon Cognito to connect to the S3 service
 
 where `E1` is an identifier for the experiment you are designing (alphanumeric characters only). This script requires the [AWS Command Line Interface](http://aws.amazon.com/cli) as well as the [jq](http://stedolan.github.io/jq) parser for JSON. As long as the AWS account that runs the script has the proper administrative privileges, the script will run all necessary operations and output the Cognito identity pool identifier as well as the S3 bucket identifier. Use these two identifiers to configure the Remote Data Store, as described below.
 
-# Sensus Configuration
+# Configuration
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
 
 * `Bucket`: Bucket into which data should be placed (output by the setup script above). Should start with the bucket name (everything after the final colon).
