@@ -1,8 +1,7 @@
 Each Probe collects data of a particular type from the device. Sensus contains Probes for many of the hardware sensors present on many smartphones. Sensus also contains Probes that can prompt the user for information, which the user supplies via speech or textual input. There are two high-level Probe types, differentiated with respect to how they collect data:
 
 1. [[Polling Probe]]:  These Probes are triggered at regular intervals. When triggered, these Probes wake up, ask the device (and perhaps the user) for some type of information, and store the resulting information in their data cache.
-
-2. [[Listening Probe]]:  These Probes are triggered by a change in state within the underlying device. For example, when an accelerometer reading is emitted the [[Accelerometer Probe]] is provided with information about device movement in each direction. Listening Probes are not active at any time other than when activated by such a state change.
+1. [[Listening Probe]]:  These Probes are triggered by a change in state within the underlying device. For example, when an accelerometer reading is emitted the [[Accelerometer Probe]] is provided with information about device movement in each direction. Listening Probes are not active at any time other than when activated by such a state change.
 
 # Configuration
 All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following parameters:
@@ -12,6 +11,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 
 # Sensus Probes
 Sensus defines the following Probes, with platform availability indicated in parentheses:
+
 * [[Facebook data|Facebook Probe]] (Android, iOS)
 * [[Running applications|Running Applications Probe]] (Android)
 * [[Text messages|Text Messages Probe]] (Android)
