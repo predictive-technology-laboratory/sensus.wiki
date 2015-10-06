@@ -9,7 +9,13 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Enabled`:  Whether the probe is enabled.
 * `Store Data`:  Whether the Probe should store the data it collects. This might be turned off if the Probe is used to trigger [[scripts|Script Probe]] but the probed data are not needed.
 
-# Sensus Probes
+# Anonymization
+All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following fields and anonymizers:
+
+* `Device ID`:  An identifier that is unique to the particular device running Sensus. Anonymizers:  `Omit` and `Hash`.
+* `Timestamp`:  Date and time at which data element from Probe was read. Anonymizers:  `Omit` and `Anonymous Timeline`.
+
+# Current Sensus Probes
 Sensus defines the following Probes, with platform availability indicated in parentheses:
 
 * [[Facebook data|Facebook Probe]] (Android, iOS)
