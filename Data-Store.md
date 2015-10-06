@@ -1,7 +1,6 @@
 Data Stores play an integral part in the Sensus system. They are the storage location for data that come off of Sensus [[Probes|Probe]]. Sensus defines the following Data Store types:
 
 * [[Local Data Store]]:  Periodically transfers data from running Probes' in-memory storage to the device's non-volatile storage (e.g., a flat file).
-
 * [[Remote Data Store]]:  Periodically transfers data from the device's Local Data Store to a remote storage system (e.g., Amazon's Simple Storage Service).
 
 # Configuration
