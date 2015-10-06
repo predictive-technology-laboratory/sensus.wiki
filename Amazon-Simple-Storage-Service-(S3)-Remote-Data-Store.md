@@ -11,9 +11,7 @@ where `E1` is an identifier for the experiment you are designing (alphanumeric c
 In addition to the parameters defined for [[Remote Data Stores|Remote Data Store]], the Amazon S3 data store defines the following parameters:
 
 * `Bucket`: Bucket into which data should be placed (output by the setup script above). Should start with the bucket name (everything after the final colon).
-
 * `Folder`: A logical folder within `Bucket` where data should be placed. This can be empty.
-
 * `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above). Note that Amazon Cognito is not available for all regions. The default region associated with the account, therefore, must be changed to one of the [supported regions](http://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/). This can be done easily by running the aws configure command.
 
 # Downloading Data from Amazon S3
