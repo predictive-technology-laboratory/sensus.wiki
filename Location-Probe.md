@@ -1,4 +1,4 @@
-There are two variations of location probe within Sensus. One takes a periodic reading (Polling Location Probe), and one listens for location changes (Listening Location Probe). The configuration is the same as for [[Polling|Polling Probe]] and [[Listening|Listening Probe]] Probes, respectively.
+There are two variations of location probe within Sensus. One takes a periodic reading (Polling Location Probe), and one listens for location changes (Listening Location Probe). The configuration is the same as for [[Polling|Polling Probe#configuration]] and [[Listening|Listening Probe#configuration]] Probes, respectively.
 
 # Anonymization
 Anonymization is identical for these Probes, as they emit the same data (coordinate locations). In addition to anonymizers defined for [[Probes|Probe#anonymization]], Location Probes define the following anonymizers:
