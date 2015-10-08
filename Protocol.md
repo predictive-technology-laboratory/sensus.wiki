@@ -70,7 +70,17 @@ A consent form would show up, and you would be expected to type in the 4-digit n
 
 Our Protocol will start.
 
+For stopping the Protocol that you have been running, tap on the Protocol name and select 'Stop' from the options menu that opens up. A prompt will ask you to confirm that you want to stop the Protocol, and the Protocol for stop running as soon as you tap on 'Yes'.
+
 # Sharing and Loading a Protocol
+ To share a Protocol, make sure that it is shareable. To make any Protocol shareable, go to the main Edit page and switch on the 'Shareable' feature.
+
+Now, go back to the options for this Protocol and tap on 'Share'. Choose the medium(For example, via email, messenger) which you want to use to share your Protocol with somebody else. The available options will depend on the Applications that are installed on your smartphone. Note that not all media will support the .sensus files(the format in which Sensus Protocols can be shared) as an attachment.
+
+To load a Protocol, open the chosen Application (the medium that was used for sharing the Protocol) on your phone. For example, if your colleague chose to share the Protocol with you via email, open the email app on your phone. Now open the received email and tap on the attachment. Confirm that you want to open it with Sensus. 
+
 
 # Locking and Unlocking a Protocol
+Go to the main Edit page on the Protocol and select the tab labeled 'Lock'. Next, you will be asked type in a password for this Protocol. Submit the password to make sure the the Protocol is password protected.
 
+To unlock the Protocol, go back to the main Edit page. This time there will be an 'Unlock' tab. Hit the tab to unlock your Protocol. 
