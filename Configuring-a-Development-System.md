@@ -14,6 +14,11 @@ After installing Xamarin (targeting Xamarin Studio or Visual Studio), you should
 
 After things are compiling properly, close Xamarin/Visual Studio and check that no modifications have been made to your local repository. If any changes have been made, they are probably due to reordering of certain files (e.g., project references within the .csproj files). Since the order of these files does not matter, you can safely `git checkout .` from the root of your Sensus repository to undo these changes.
 
+Lastly, create a symbolic link from `Scripts/git-pre-commit.sh` to `.git/hooks/pre-commit` in your local Sensus repository and make the script executable. For example:
+
+    ln -s [FULL PATH TO SENSUS REPO]/Scripts/git-pre-commit.sh [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
+    chmod +x [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
+
 You now have a clean, compiling version of Sensus. Head on over to [[Source Code Architecture]] to learn more.
 
 # Contributing Source Code
