@@ -16,7 +16,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Timestamp`:  Date and time at which a data element from the Probe was read. Anonymizers:  `Omit` and `Anonymous Timeline`.
 
 # Current Sensus Probes
-Sensus defines the following Probes, with platform availability indicated in parentheses:
+Sensus defines the following Probes, with platform availability indicated in parentheses (all listed probes are implemented -- links might be missing only because we haven't had time to add the associated pages to this wiki).
 
 * [[Facebook data|Facebook Probe]] (Android, iOS)
 * [[Running applications|Running Applications Probe]] (Android)
