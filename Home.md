@@ -6,7 +6,7 @@ Sensus is a cross-platform (Android, iOS, and Windows Phone) system for mobile c
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl), for use in experiments related to public health and safety. However, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # Obtaining and Using Sensus
-Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus). The iOS version of Sensus is not in the iOS App Store, but it can be compiled from the source code in this repository. We have not yet started developing the Windows Phone version of Sensus.
+Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We have not yet started developing the Windows Phone version of Sensus.
 
 We are developing an end-user [[manual|Sensus Manual]].
 
