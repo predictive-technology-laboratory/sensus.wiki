@@ -6,9 +6,7 @@ Sensus is a cross-platform (Android and iOS) system for mobile crowd-sensing. Se
 Sensus has been designed and implemented by researchers at the University of Virginia [Predictive Technology Laboratory](http://ptl.sys.virginia.edu/ptl), for use in experiments related to public health and safety. However, Sensus is a general-purpose system. Researchers in other fields, industrial companies, and individuals interested in self-monitoring might find it useful. The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
 
 # Obtaining and Using Sensus
-Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We have not yet started developing the Windows Phone version of Sensus.
-
-We are developing an end-user [[manual|Sensus Manual]].
+Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We are developing an end-user [[manual|Sensus Manual]].
 
 # Data Collection
 The list of data types collected varies across platforms and devices. The current list can be found [here](https://github.com/MatthewGerber/sensus/wiki/Probe#sensus-probes). Availability of these data types will depend on the device being used.
