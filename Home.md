@@ -23,4 +23,4 @@ Sensus has been developed under the Apache 2.0 license, and you are welcome to c
 * [[Releasing Sensus]]
 
 # Support
-Have questions or suggestions? Please send them to uva.ptl@gmail.com.
+Have questions or suggestions? Interested in using Sensus in one of your studies? Please contact uva.ptl@gmail.com.
