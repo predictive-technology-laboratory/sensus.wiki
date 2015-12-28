@@ -1,6 +1,6 @@
 ![Sensus Banner](https://github.com/predictive-technology-laboratory/sensus/blob/develop/Sensus.Android/Resources/app-store/Sensus-feature-graphic.png)
 
-Sensus is a cross-platform (Android and iOS) system for mobile crowd-sensing. Sensus is implemented as an application that runs in the background on mobile devices. While it is running, Sensus monitors various types of information flowing through the device, interacts with the user to solicit information, and coordinates the collection, anonymization, and storage of this information locally on the device as well as remotely on cloud servers. Key features include the following:
+Sensus is a cross-platform (Android and iOS) system for mobile crowd-sensing. Sensus is implemented as an application that runs on mobile devices. While it is running, Sensus monitors various types of information flowing through the device, interacts with the user to solicit information, and coordinates the collection, anonymization, and storage of this information locally on the device as well as remotely on cloud servers. Key features include the following:
 
 * **In-app configuration of sensing plans.** There is only one app to install. You use the app to design a sensing plan, which can be immediately distributed to participants who execute the plan within the app on their devices.
 * **Minimal infrastructure requirements.** The app is entirely self-contained. No external servers are required unless you would like to push data to the cloud (e.g., Amazon) for centralized storage, which is supported with minimal effort.
