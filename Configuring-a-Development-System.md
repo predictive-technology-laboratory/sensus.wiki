@@ -19,7 +19,7 @@ Lastly, create a symbolic link from `Scripts/git-pre-commit.sh` to `.git/hooks/p
     ln -s [FULL PATH TO SENSUS REPO]/Scripts/git-pre-commit.sh [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
     chmod +x [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
 
-You now have a clean, compiling version of Sensus. Head on over to [[Source Code Architecture]] to learn more.
+You now have a clean, compiling version of Sensus. Head on over to [[Source Code Architecture]] or [[Developing Sensus]] to learn more.
 
 # Common Configuration/Build Problems
 
