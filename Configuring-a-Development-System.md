@@ -22,7 +22,12 @@ Lastly, create a symbolic link from `Scripts/git-pre-commit.sh` to `.git/hooks/p
 You now have a clean, compiling version of Sensus. Head on over to [[Source Code Architecture]] to learn more.
 
 # Contributing Source Code
-If you would like to contribute source code to the Sensus project, please first fork the Sensus repository on GitHub to your personal GitHub account. Next, clone your GitHub Sensus repository to your local machine and follow the above setup instructions to compile the source code. When you are ready to add your new feature or bug fix, please [create an issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) describing the feature or bug fix. Mention @predictive-technology-laboratory/owners in the description to let us know about the issue, and we will create a new branch within the Sensus repository. Fetch this branch into your local repository, make your changes, and push them back up to GitHub. Then create a pull request from your GitHub Sensus repository into our GitHub Sensus repository. We will review the pull request, suggest changes, and eventually merge the changes into develop.
+If you would like to contribute source code to the Sensus project, please follow the steps below:
+  1. Fork the Sensus repository on GitHub to your personal GitHub account.
+  1. Clone your GitHub Sensus repository to your local machine and follow the above setup instructions to compile the source code.
+  1. [Create an issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) describing the feature or bug fix. Mention @predictive-technology-laboratory/owners in the description to let us know about the issue, and we will create a new branch within the Sensus repository for your work.
+  1. Fetch the new branch into your local repository, make your changes within this branch, and push the branch back up to GitHub.
+  1. Create a pull request from your GitHub Sensus repository into our GitHub Sensus repository. We will review the pull request, suggest changes, and eventually merge the changes into develop.
 
 # Common Problems
 
