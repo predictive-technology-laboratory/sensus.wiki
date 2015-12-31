@@ -24,7 +24,7 @@ The Sensus system is paired with an analytics library written in R ([[SensusR]])
 Sensus has been developed under the Apache 2.0 license, and you are welcome to contribute to its development. Below, you will find some useful information:
 * [[Configuring a Development System]]
 * [[Source Code Architecture]]
-* [[Development Guidelines]]
+* [[Developing Sensus]]
 * [Issues](https://github.com/MatthewGerber/sensus/issues)
 * [[Releasing Sensus]]
 
