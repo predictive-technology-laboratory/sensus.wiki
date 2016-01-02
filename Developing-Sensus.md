@@ -27,8 +27,9 @@ The start of every source code file must contain the following copyright notice:
     // See the License for the specific language governing permissions and
     // limitations under the License.
 
-Next are the `using` declarations:
+Next is a blank line followed by the `using` declarations:
 
+    
     using System;
     ...
 
