@@ -77,6 +77,7 @@ Next are any methods:
     }
 
 Some miscellaneous conventions and guidelines:
+* Always reference private variables within a class rather than their properties.
 * Use grammatically appropriate variable names. For example, a list of `string` objects representing names should be declared as `List<string> names`, and the associated `foreach` statement should be `foreach(string name in names)`.
 * Do not update packages while you work. Such changes will often create conflicts with other developers.
 * Do not submit code that is commented out.
