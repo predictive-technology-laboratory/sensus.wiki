@@ -10,11 +10,11 @@ Developing Sensus requires the following:
 See the Xamarin documentation for additional information on these requirements.
 
 # Setup
-After installing Xamarin (targeting Xamarin Studio or Visual Studio), you should open Xamarin/Visual Studio and grab any remaining updates for the environment. Next, fork the official Sensus repository to your personal GitHub account and then clone the Sensus repository from your personal GitHub account to your local machine. Next, open the Sensus solution within Xamarin/Visual Studio. The IDE should automatically restore the packages and components required for the solution, and you should be able to build the solution. Sometimes, Xamarin Studio will have trouble restoring the Xamarin Components used by Sensus. If it looks like the components are stuck at "Resolving Component...", try restarting Xamarin Studio, perhaps multiple times.
-
-After things are compiling properly, close Xamarin/Visual Studio and check that no modifications have been made to your local repository. If any changes have been made, they are probably due to reordering of certain files (e.g., project references within the .csproj files). Since the order of these files does not matter, you can safely `git checkout .` from the root of your Sensus repository to undo these changes.
-
-Lastly, create a symbolic link from `Scripts/git-pre-commit.sh` to `.git/hooks/pre-commit` in your local Sensus repository and make the script executable. For example:
+1. After installing Xamarin (targeting Xamarin Studio or Visual Studio), you should open Xamarin/Visual Studio and grab any remaining updates for the environment.
+1. Fork the official Sensus repository to your personal GitHub account and then clone the Sensus repository from your personal GitHub account to your local machine.
+1. Open the Sensus solution within Xamarin/Visual Studio. The IDE should automatically restore the packages and components required for the solution, and you should be able to build the solution. Sometimes, Xamarin Studio will have trouble restoring the Xamarin Components used by Sensus. If it looks like the components are stuck at "Resolving Component...", try restarting Xamarin Studio, perhaps multiple times. Also, there are sometimes issues with packages that we have had to address by building our own private versions of the officially distributed packages (e.g., Nugets). See the `ReferenceFixes` directory for more information and tips on fixing related build errors.
+1. After things are compiling properly, close Xamarin/Visual Studio and check that no modifications have been made to your local repository. If any changes have been made, they are probably due to reordering of certain files (e.g., project references within the .csproj files). Since the order of these files does not matter, you can safely `git checkout .` from the root of your Sensus repository to undo these changes.
+1. Lastly, create a symbolic link from `Scripts/git-pre-commit.sh` to `.git/hooks/pre-commit` in your local Sensus repository and make the script executable. For example:
 
     ln -s [FULL PATH TO SENSUS REPO]/Scripts/git-pre-commit.sh [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
     chmod +x [FULL PATH TO SENSUS REPO]/.git/hooks/pre-commit
