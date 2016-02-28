@@ -15,14 +15,8 @@ In addition to the parameters defined for [[Remote Data Stores|Remote Data Store
 * `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above). Note that Amazon Cognito is not available for all regions. The default region associated with the account, therefore, must be changed to one of the [supported regions](http://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/). This can be done easily by running the aws configure command.
 
 # Downloading Data from Amazon S3
-First, install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `sensus` and perhaps a folder named `experiment`, you can download all of your Sensus data with the following command (or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh)):
+Install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `data` and perhaps a folder named `experiment`, you can download all of your Sensus data with the following command (or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh)):
 
-    aws s3 cp --recursive s3://sensus/experiment ./data
+    aws s3 cp --recursive s3://data/experiment ./data
 
-This will download all objects under `experiment` into the directory `data`, creating the latter if needed. If you would like all of your data to be concatenated into a single file (e.g., for ingest into [[SensusR]]), use the following command after the one above (or run [ConcatenateFiles](https://github.com/MatthewGerber/sensus/blob/master/Scripts/ConcatenateFiles.sh)):
-
-    find ./data -type f -exec sh -c 'cat {} >> ./all_data; echo >> ./all_data' \;
-
-The above command will consolidate all files under `./data` into the file `./all_data`.
-
-Alternatively, you can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
+This will download all objects under `experiment` into the directory `data`, creating the latter if needed. Alternatively, you can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
