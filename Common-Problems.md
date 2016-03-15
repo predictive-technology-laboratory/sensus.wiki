@@ -1,9 +1,9 @@
 Below are common problems that you might encounter when using Sensus. If your problem is not listed here, please email us at uva.ptl@gmail.com and we will add it.
 
 # All Platforms
-### Unable to Open Survey
+### Unable to Open Protocol from Email Attachment
 <img align="right" src ="/predictive-technology-laboratory/sensus/wiki/images/common01.png" />
-On rare occasions, phones will open a survey as a text file. This image is how it will display on an iPhone. In order for your phone to open the survey in Sensus, you will have to long-press on the document or link. When the options display, press "Copy to Sensus."
+On rare occasions, phones will open a protocol as a text file. This image is how it will display on an iPhone. In order for your phone to open the protocol in Sensus, you will have to long-press on the document or link. When the options display, press "Copy to Sensus."
  
 [[images/common02.png]]
 
