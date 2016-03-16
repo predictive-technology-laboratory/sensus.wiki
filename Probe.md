@@ -26,7 +26,7 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Light level|Light Probe]] (Android)
 * [[Sound level|Sound Probe]] (Android, iOS)
 * [[Battery level|Battery Probe]] (Android, iOS)
-* [[Screen on/off|Screen Probe]] (Android, iOS)
+* [[Screen on/off|Screen Probe]] (Android)
 * [[Altitude|Altitude Probe]] (Android, iOS)
 * [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Compass heading|Compass Probe]] (Android, iOS)
