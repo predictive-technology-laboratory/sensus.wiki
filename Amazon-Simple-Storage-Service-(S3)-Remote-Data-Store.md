@@ -41,8 +41,16 @@ In addition to the parameters defined for [[Remote Data Stores|Remote Data Store
 * `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above). Note that Amazon Cognito is not available for all regions. The default region associated with the account, therefore, must be changed to one of the [supported regions](http://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/). This can be done easily by running the `aws configure` command.
 
 # Downloading Data from Amazon S3
-Install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `data` and perhaps a folder named `experiment`, you can download all of your Sensus data with the following command (or by running [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh)):
+Install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `BUCKET` and a folder named `EXPERIMENT`, you can download all of your Sensus data in a few different ways:
 
-    aws s3 cp --recursive s3://data/experiment ./data
+1. You can execute the following command to download everything to a directory named `data` on your desktop:
 
-This will download all objects under `experiment` into the directory `data`, creating the latter if needed. Alternatively, you can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
+    ```
+    aws s3 cp --recursive s3://BUCKET/EXPERIMENT ~/data
+    ```
+
+1. You can run [DownloadFromAmazonS3](https://github.com/MatthewGerber/sensus/blob/master/Scripts/DownloadFromAmazonS3.sh).
+
+1. You can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
+
+1. You can call the `download.from.aws.s3` method in [SensusR](https://cran.r-project.org/web/packages/SensusR/index.html).
