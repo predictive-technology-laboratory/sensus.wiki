@@ -4,3 +4,4 @@ Listening Probes are triggered by a change in state within the underlying device
 In addition to the parameters defined for [[Probes|Probe#configuration]], Listening Probes define the following parameters:
 
 * `Max Data / Second`:  The maximum number of times data will be recorded and stored in one second.
+* `Keep Device Awake`:  Whether or not to keep the device awake while listening in the background. If turned off, listening probes will stop taking readings when the device goes to sleep. Only affects Android.
