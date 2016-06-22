@@ -27,7 +27,9 @@ The following steps were adapted from http://www.r-bloggers.com/how-to-check-you
 1. Run `sudo pkgutil --forget org.r-project.R.XXXX.fw.pkg` so that the installer does not overwrite your current R installation. In this command, `XXXX` is your Mac OS version. This can be found with `pkgutil --packages | grep r-project`.
 1. Rename your R.app and R64.app or move them temporarily into another folder, as the installer of R-devel probably will replace them by new version that are not compatible with your existing stable R version.
 1. Install [R-devel](http://r.research.att.com) if you haven't already.
-1. Use [RSwitch](http://r.research.att.com/#other) to change the active R version to R-devel.
+1. Install [RSwitch](http://r.research.att.com/#other).
+1. Use RSwitch to change to your normal version of R and then build SensusR via RStudio Build > Build Source Package.
+1. Use RSwitch to change to R-devel.
 1. Install packages which your own packages depends on. You have to do it from source, as the binaries for the R-devel do not exist. As of SensusR 2.0.0 this command is `install.packages(c("jsonlite","lubridate","plyr","sp","ggmap","ggplot2"), type = "source")`. Note that ggplot2 requires the jpeg package. In order to install the latter from source you first need to install jpeg via Homebrew using `brew install jpeg`.
-1. Check your own package:  `R CMD check SensusR_2.0.0.tar.gz --as-cran`
+1. Check the package:  `R CMD check SensusR_2.0.0.tar.gz --as-cran`
 
