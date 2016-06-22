@@ -53,4 +53,4 @@ Install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming yo
 
 1. You can use a third-party application like [Bucket Explorer](http://www.bucketexplorer.com) to browse and download data from Amazon S3.
 
-1. You can call the `download.from.aws.s3` method in [SensusR](https://cran.r-project.org/web/packages/SensusR/index.html).
+1. You can call the `sensus.sync.from.aws.s3` function in [SensusR](https://cran.r-project.org/web/packages/SensusR/index.html).
