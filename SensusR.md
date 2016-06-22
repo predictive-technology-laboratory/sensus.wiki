@@ -21,7 +21,9 @@ In some situations (e.g., where privacy is a major concern), it might be better 
 # Developing SensusR
 
 # Releasing SensusR
+
 The following steps were adapted from http://www.r-bloggers.com/how-to-check-your-package-with-r-devel.
+
 1. Run `sudo pkgutil --forget org.r-project.R.XXXX.fw.pkg` so that the installer does not overwrite your current R installation. XXXX is your Mac OS version. This can be found with `pkgutil --packages | grep r-project`.
 1. Rename your R.app and R64.app or move them temporarily into another folder, as the installer of R-devel probably will replace them by new version that are not compatible with your existing stable R version.
 1. Install [R-devel](http://r.research.att.com) if you haven't already.
