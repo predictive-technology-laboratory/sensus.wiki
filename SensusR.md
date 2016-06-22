@@ -16,10 +16,6 @@ To obtain data stored in your Amazon S3 bucket, follow the [Amazon S3 instructio
 ### File Local Data Store Only (No Remote Data Store)
 In some situations (e.g., where privacy is a major concern), it might be better to store all Sensus data locally on the participant's device. The tradeoff, of course, is usage of the device's on-board storage, which might be substantial over time. Nonetheless, if remote storage is not possible, then no other alternatives exist. To share the data that have accumulated in the Local Data Store, go [[here|Local Data Store]].
 
-# Using SensusR
-
-# Developing SensusR
-
 # Releasing SensusR
 
 The following steps were adapted from http://www.r-bloggers.com/how-to-check-your-package-with-r-devel.
