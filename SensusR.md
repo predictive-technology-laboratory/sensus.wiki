@@ -19,3 +19,5 @@ In some situations (e.g., where privacy is a major concern), it might be better 
 # Using SensusR
 
 # Developing SensusR
+
+# Releasing SensusR
