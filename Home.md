@@ -5,12 +5,12 @@ Sensus is an app that turns iOS and Android smartphones into sensor platforms. T
 Sensus's key features include the following:
 
 * **Cross-platform compatibility with native performance** Most apps like Sensus are available for either Android or iOS but not both. This limits the target audience and threatens the validity of any study that requires a representative population of smartphone users. Sensus runs uniformly on Android and iOS.
-* **Gathering of information from a wide range of hardware and software sensors** A complete list can be found [here](https://github.com/predictive-technology-laboratory/sensus/wiki/Probe#current-sensus-probes).
+* **Comprehensive sensing** A complete list can be found [here](https://github.com/predictive-technology-laboratory/sensus/wiki/Probe#current-sensus-probes).
 * **Device-initiated custom surveys** Prompt participants to complete custom surveys that are triggered by sensed data. For example, surveys can be triggered on the basis GPS location or proximity to points of interest; speed, acceleration, light and sound levels; after phone calls or text messages; and so on. Virtually any [probed data](https://github.com/predictive-technology-laboratory/sensus/wiki/Probe#current-sensus-probes) can be used to trigger a custom survey.
 * **Fine-grained anonymization controls** You decide which aspects of the data are anonymized and how the anonymization is done.
 * **Minimal infrastructure requirements** The app is entirely self-contained. No external servers are required unless you would like to push data to the cloud (e.g., Amazon) for centralized storage, which is supported with minimal effort.
 * **Analytics** The Sensus system is paired with an analytics library written in R ([[SensusR]]), making data ingest, display, and analysis straightforward.
-* **In-app configuration of sensing plans** There is only one app to install. You use the app to design a sensing plan, which can be immediately distributed to participants who execute the plan within the app on their devices.
+* **In-app configuration of sensing plans** There is only one app to install. You use the app to design a sensing plan, which can be immediately distributed to participants who execute the plan within the app on their devices. No programming experience is needed, and you do not need to release your own version of Sensus to the Android and iOS stores.
 * **Randomized controlled trials** Multiple sensing plans can be delivered to participants in bundles that support double-blind assignment of participants to plan variations. This supports randomized controlled trials of plan parameters.
 
 # Obtaining and Using Sensus
