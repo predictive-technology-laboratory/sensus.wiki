@@ -39,11 +39,11 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Screen on/off|Screen Probe]] (Android)
 
 ## Location and Movement
+* [[Acceleration|Acceleration Probe]] (Android, iOS)
 * [[Altitude|Altitude Probe]] (Android, iOS)
-* [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Compass heading|Compass Probe]] (Android, iOS)
 * [[Location|Location Probe]] (Android, iOS)
-* [[Acceleration|Acceleration Probe]] (Android, iOS)
+* [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Speed|Speed Probe]] (Android, iOS)
 
 ## Interaction
@@ -54,7 +54,6 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Air Pressure|Microsoft Band Air Pressure Probe]] (Android, iOS)
 * [[Air Temperature|Microsoft Band Air Temperature Probe]] (Android, iOS)
 * [[Calories|Microsoft Band Calories Probe]] (Android, iOS)
-* [[Skin Contact|Microsoft Band Contact Probe]] (Android, iOS)
 * [[Distance|Microsoft Band Distance Probe]] (Android, iOS)
 * [[Galvanic Skin Response|Microsoft Band Galvanic Skin Response Probe]] (Android, iOS)
 * [[Gyroscope|Microsoft Band Gyroscope Probe]] (Android, iOS)
@@ -62,6 +61,7 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Light|Microsoft Band Light Probe]] (Android, iOS)
 * [[Pedometer|Microsoft Band Pedometer Probe]] (Android, iOS)
 * [[R-R Interval|Microsoft Band R-R Interval Probe]] (Android, iOS)
+* [[Skin Contact|Microsoft Band Contact Probe]] (Android, iOS)
 * [[Skin Temperature|Microsoft Band Skin Temperature Probe]] (Android, iOS)
 * [[Step Count|Microsoft Band Step Count Probe]] (Android, iOS)
 * [[Ultraviolet Light Exposure|Microsoft Band Ultraviolet Light Exposure Probe]] (Android, iOS)
