@@ -6,4 +6,4 @@ A Local Data Store accumulates probed data in an internal memory-based store. Pe
 # Configuration
 In addition to the parameters defined for [[Data Stores|Data Store]], Local Data Stores define the following parameters:
 
-* `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]] associated with the [[Protocol]].
+* `Upload to Remote`:  Whether or not to upload data to the [[Remote Data Store]] associated with the [[Protocol]]. If this is turned off, then data will accumulate in the Local Data Store and will never be transferred to a remote server. The data can still be manually transferred off of the device.
