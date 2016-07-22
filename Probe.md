@@ -16,7 +16,9 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Timestamp`:  Date and time at which a data element from the Probe was read. Anonymizers:  `Omit` and `Anonymous Timeline`.
 
 # Current Sensus Probes
-Sensus defines the following Probes, with platform availability indicated in parentheses (all listed probes are implemented -- links might be missing only because we haven't had time to add the associated pages to this wiki).
+Sensus defines the following Probes, with platform availability indicated in parentheses (all listed probes are implemented -- links might be missing only because we haven't had time to add the associated pages to this wiki). Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used.
+
+Privacy and anonymization are described [[here|Privacy and Anonymization]].
 
 ## Apps
 * [[Facebook data|Facebook Probe]] (Android, iOS)
@@ -65,8 +67,3 @@ Sensus defines the following Probes, with platform availability indicated in par
 * [[Skin temperature|Microsoft Band Skin Temperature Probe]] (Android, iOS)
 * [[Step count|Microsoft Band Step Count Probe]] (Android, iOS)
 * [[Ultraviolet light exposure|Microsoft Band Ultraviolet Light Exposure Probe]] (Android, iOS)
-
-Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used.
-
-Privacy and anonymization are described [[here|Privacy and Anonymization]].
-
