@@ -4,3 +4,4 @@ Polling Probes are triggered at regular intervals. When triggered, Polling Probe
 In addition to the parameters defined for [[Probes|Probe#configuration]], Polling Probes define the following parameters:
 
 * `Sleep Duration (MS)`:  How long to sleep (become inactive) between successive polling operations.
+* `Timeout (Mins.)`:  How long the probe has to complete a single poll operation before being cancelled.
