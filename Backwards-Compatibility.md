@@ -24,6 +24,3 @@ The `IsInteractive` property on the `PowerManager` class was introduced at API l
 
 ## iOS
 At this point, we do not have specific guidelines on backwards compatibility for iOS.
-
-## Windows Phone
-At this point, we do not have specific guidelines on backwards compatibility for Windows Phone.
