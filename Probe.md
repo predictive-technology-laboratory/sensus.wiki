@@ -18,23 +18,53 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 # Current Sensus Probes
 Sensus defines the following Probes, with platform availability indicated in parentheses (all listed probes are implemented -- links might be missing only because we haven't had time to add the associated pages to this wiki).
 
+## Apps
 * [[Facebook data|Facebook Probe]] (Android, iOS)
-* [[Text messages|Text Messages Probe]] (Android)
+
+## Communication
 * [[Phone calls|Telephony Probe]] (Android)
+* [[Text messages|Text Messages Probe]] (Android)
+
+## Network
 * [[Bluetooth proximity|Bluetooth Probe]] (Android)
+* [[Cell tower|Cell Tower Probe]] (Android)
+* [[WLAN access point|WLAN Probe]] (Android, iOS)
+
+## Environment
 * [[Light level|Light Probe]] (Android)
 * [[Sound level|Sound Probe]] (Android, iOS)
+
+## Device
 * [[Battery level|Battery Probe]] (Android, iOS)
 * [[Screen on/off|Screen Probe]] (Android)
+
+## Location and Movement
 * [[Altitude|Altitude Probe]] (Android, iOS)
 * [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Compass heading|Compass Probe]] (Android, iOS)
 * [[Location|Location Probe]] (Android, iOS)
 * [[Acceleration|Acceleration Probe]] (Android, iOS)
 * [[Speed|Speed Probe]] (Android, iOS)
-* [[Cell tower|Cell Tower Probe]] (Android)
-* [[WLAN access point|WLAN Probe]] (Android, iOS)
+
+## Interaction
 * [[Interactive scripts|Script Probe]] (Android, iOS)
+
+## [Microsoft Band](https://www.microsoft.com/microsoft-band/en-us)
+* [[Accelerometer|Microsoft Band Accelerometer Probe]] (Android, iOS)
+* [[Air Pressure|Microsoft Band Air Pressure Probe]] (Android, iOS)
+* [[Air Temperature|Microsoft Band Air Temperature Probe]] (Android, iOS)
+* [[Calories|Microsoft Band Calories Probe]] (Android, iOS)
+* [[Skin Contact|Microsoft Band Contact Probe]] (Android, iOS)
+* [[Distance|Microsoft Band Distance Probe]] (Android, iOS)
+* [[Galvanic Skin Response|Microsoft Band Galvanic Skin Response Probe]] (Android, iOS)
+* [[Gyroscope|Microsoft Band Gyroscope Probe]] (Android, iOS)
+* [[Heart Rate|Microsoft Band Heart Rate Probe]] (Android, iOS)
+* [[Light|Microsoft Band Light Probe]] (Android, iOS)
+* [[Pedometer|Microsoft Band Pedometer Probe]] (Android, iOS)
+* [[R-R Interval|Microsoft Band R-R Interval Probe]] (Android, iOS)
+* [[Skin Temperature|Microsoft Band Skin Temperature Probe]] (Android, iOS)
+* [[Step Count|Microsoft Band Step Count Probe]] (Android, iOS)
+* [[Ultraviolet Light Exposure|Microsoft Band Ultraviolet Light Exposure Probe]] (Android, iOS)
 
 Each device manufacturer (e.g., Apple, Motorola, Samsung, etc.) is responsible for implementing the hardware/software aspects of each sensor; thus, availability and reliability of these Probes will depend on the device being used.
 
