@@ -8,6 +8,3 @@ The Sensus system is made up of the following primary components:
 The overall architecture of these and other components is depicted graphically below:
 
 ![sensus architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Architecture/Conceptual.png)
-
-# The Main Screen
-<img src="https://raw.githubusercontent.com/predictive-technology-laboratory/sensus/master/Sensus.Android/Screenshots/main_screen.png" width="300" align="middle" vspace="10px">
