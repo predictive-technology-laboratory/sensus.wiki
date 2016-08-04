@@ -1,7 +1,4 @@
-There are two variations of location probe within Sensus. One takes a periodic reading (Polling Location Probe), and one listens for location changes (Listening Location Probe). The configuration is the same as for [[Polling|Polling Probe#configuration]] and [[Listening|Listening Probe#configuration]] Probes, respectively.
-
-# Anonymization
-Anonymization is identical for these Probes, as they emit the same data (coordinate locations). In addition to anonymizers defined for [[Probes|Probe#anonymization]], Location Probes define the following fields and anonymizers:
+There are two variations of location probe within Sensus. One takes a periodic reading (Polling Location Probe), and one listens continuously for location changes (Listening Location Probe). The configuration is the same as for [[Polling|Polling Probe#configuration]] and [[Listening|Listening Probe#configuration]] Probes, respectively. Anonymization is identical for the Polling and Listening Location Probes, as they emit data in the same format (coordinate locations). In addition to anonymizers defined for [[Probes|Probe#anonymization]], Location Probes define the following fields and anonymizers:
 
 * `Latitude`:  Latitude coordinate, measured in decimal degrees north and south of the equator per the WGS 1984 datum. Anonymizers:  `Omit`, `Round to Tenths`, `Round to Hundredths`, `Round to Thousandths`.
 * `Longitude`:  Longitude coordinate, measured in decimal degrees west and east of the prime meridian per the WGS 1984 datum. Anonymizers:  `Omit`, `Round to Tenths`, `Round to Hundredths`, `Round to Thousandths`.
