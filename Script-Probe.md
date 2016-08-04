@@ -13,7 +13,7 @@ In addition to what is defined for [[Probes|Probe#data-and-anonymization]], Scri
 * `Latitude`:  Latitude of GPS reading taken when user submitted the response (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when user submitted the response (if enabled).
 * `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
-* `PresentationTimestamp`:  Timestamp of when a script survey was first presented to the user.
+* `FirstRunTimestamp`:  Timestamp of when a script survey was first presented to the user.
 * `CompletionRecords`:  A trace of activity for the input.
 
 When a user submits a survey, a `ScriptDatum` object with the above fields is submitted for each input in the survey (e.g., each text entry, multiple-choice item, etc.). However, if the user does not submit the survey, no such `ScriptDatum` objects will be submitted. As a means of tracking the deployment and response/non-response of surveys, Sensus also submits an additional `ScriptRunDatum` object each time the survey is displayed to the user, regardless of whether the user ends up submitting their survey answers. These `ScriptRunDatum` objects have the following fields:
