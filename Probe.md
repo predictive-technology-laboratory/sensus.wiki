@@ -11,7 +11,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Max Chart Data Count`:  How much data to save from the probe for the purpose of [[charting|Viewing Probe Data]].
 
 # Data and Anonymization
-All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following fields and [[anonymizers|Privacy and Anonymization#anonymization]]:
+All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) generate data with the following fields and [[anonymizers|Privacy and Anonymization#anonymization]]:
 
 * `Device ID`:  An identifier that is unique to the particular device running Sensus. Anonymizers:  `Omit` and `Hash`.
 * `Timestamp`:  Date and time at which a data element from the Probe was read. Anonymizers:  `Omit` and `Anonymous Timeline`.
