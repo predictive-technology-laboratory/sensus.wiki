@@ -49,8 +49,8 @@ Privacy and anonymization are described [[here|Privacy and Anonymization]].
 * [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Speed|Speed Probe]] (Android, iOS)
 
-## Interaction
-* [[Interactive scripts|Script Probe]] (Android, iOS)
+## User Input
+* [[Scripts (Surveys)|Script Probe]] (Android, iOS)
 
 ## [Microsoft Band](https://www.microsoft.com/microsoft-band/en-us)
 * [[Accelerometer|Microsoft Band Accelerometer Probe]] (Android, iOS)
