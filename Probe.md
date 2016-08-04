@@ -10,7 +10,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 * `Store Data`:  Whether the Probe should store the data it collects. This might be turned off if the Probe is used to trigger [[scripts|Script Probe]] but the probed data are not needed.
 * `Max Chart Data Count`:  How much data to save from the probe for the purpose of [[charting|Viewing Probe Data]].
 
-# Anonymization
+# Data and Anonymization
 All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) define the following fields and [[anonymizers|Privacy and Anonymization#anonymization]]:
 
 * `Device ID`:  An identifier that is unique to the particular device running Sensus. Anonymizers:  `Omit` and `Hash`.
