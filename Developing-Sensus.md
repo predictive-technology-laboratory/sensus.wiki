@@ -2,11 +2,10 @@
 If you would like to contribute source code to the Sensus project, please follow the steps below:
   1. Fork the Sensus repository on GitHub to your personal GitHub account.
   1. Clone your GitHub Sensus repository to your local machine and follow [[the guide | Configuring a Development System]] to compile the source code.
-  1. [Create an issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) describing the feature or bug fix. Mention @predictive-technology-laboratory/owners in the description to let us know about the issue, and we will create a new branch within the Sensus repository for your work.
-  1. Fetch the new branch into your local repository, make your changes within this branch, and push the branch back up to GitHub.
-  1. Create a pull request from your GitHub Sensus repository into our GitHub Sensus repository.
-  1. Add a comment to the associated issue indicating that your pull request is ready to be reviewed.
-  1. We will review the pull request, suggest changes, and perhaps merge the changes into develop.
+  1. [Create an issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) describing the feature or bug fix.
+  1. Make your changes within the `develop` branch of your local repository, and push the changes to your fork of Sensus on GitHub.
+  1. Create a pull request from the `develop` branch of your GitHub Sensus repository into the `develop` branch of our GitHub Sensus repository.
+  1. We will review the pull request, suggest changes, and perhaps merge the changes into `develop`.
 
 # Coding Conventions
 The following snippet (full file [here](https://github.com/predictive-technology-laboratory/sensus/blob/develop/Sensus.Android/AndroidSensusServiceHelper.cs)) demonstrates many of the coding conventions within Sensus. These must be strictly adhered to.
