@@ -16,6 +16,8 @@ Sensus's key features include the following:
 # Obtaining and Using Sensus
 Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We are developing an end-user [[Manual|Sensus Manual]]. Take a look at our [[Common Problems]] page for tips on using Sensus. You can also take a look at the [[Contributed Resources]] from others who have used Sensus.
 
+If you would like to try out the beta (early release) versions of Sensus for Android, you can join the testing program [here](https://play.google.com/apps/testing/edu.virginia.sie.ptl.sensus).
+
 # Citing Sensus
 If you are using Sensus in your research and would like to cite it, please use the following citation:
 
