@@ -42,7 +42,7 @@ Privacy and anonymization are described [[here|Privacy and Anonymization]].
 * [[Screen on/off|Screen Probe]] (Android)
 
 ## Location and Movement
-* [[Acceleration|Acceleration Probe]] (Android, iOS)
+* [[Acceleration|Accelerometer Probe]] (Android, iOS)
 * [[Altitude|Altitude Probe]] (Android, iOS)
 * [[Compass heading|Compass Probe]] (Android, iOS)
 * [[Location|Location Probe]] (Android, iOS)
