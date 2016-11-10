@@ -1,4 +1,4 @@
-Polling Probes are triggered at regular intervals.* When triggered, Polling Probes ask the device (and perhaps the user) for some type of information and store the resulting information in the [[Local Data Store]].
+Polling Probes are triggered at regular intervals. When triggered, Polling Probes ask the device (and perhaps the user) for some type of information and store the resulting information in the [[Local Data Store]].
 
 # Configuration
 In addition to the parameters defined for [[Probes|Probe#configuration]], Polling Probes define the following parameters:
