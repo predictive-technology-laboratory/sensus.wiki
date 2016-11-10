@@ -13,7 +13,7 @@ In addition to what is defined for [[Probes|Probe#data-and-anonymization]], Scri
 * `Latitude`:  Latitude of GPS reading taken when user submitted the response (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when user submitted the response (if enabled).
 * `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
-* `RunTimestamp`:  Timestamp of when a script survey was first generated.
+* `RunTimestamp`:  Timestamp of when a script survey was made available to the user for completion.
 * `CompletionRecords`:  A trace of activity for the input.
 * `SubmissionTimestamp`:  Timestamp of when the user tapped the Submit button on the survey form.
 
@@ -24,6 +24,7 @@ When a user submits a survey, a `ScriptDatum` object with the above fields is su
 * `ScriptId`:  Identifier for a script. This does not change across invocations of the script.
 * `ScriptName`:  Descriptive name for a script.
 * `RunId`:  Identifier for a particular invocation of a script. This changes for each new invocation of the script.
+* `ScheduledTimestamp`:  Some scripts are triggered by other probes, and some scripts are scheduled. If the script is of the latter type, this field indicates when the script was scheduled to run.
 * `Triggering Datum ID`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
 * `Latitude`:  Latitude of GPS reading taken when the survey was displayed to the user (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when the survey was displayed to the user (if enabled).
