@@ -5,6 +5,8 @@ In addition to the parameters defined for [[Probes|Probe#configuration]], Pollin
 
 * `Sleep Duration (MS)`:  How long to sleep (become inactive) between successive polling operations.
 * `Timeout (Mins.)`:  How long the probe has to complete a single poll operation before being cancelled.
+* `Significant Change Poll`: **Available on iOS only**. Whether or not to poll when a significant change in location has occurred. See [here](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/LocationAwarenessPG/CoreLocation/CoreLocation.html) for more information on significant changes.
+* `Significant Change Override Scheduled Polls`:  **Available on iOS only**. Has no effect if significant-change polling is disabled. If significant-change polling is enabled:  (1) If this is on, polling will only occur on significant changes. (2) If this is off, polling will occur based on sleep durations and on significant changes.
 
 # *Android versus iOS Behavior
 On Android, all Polling Probes are able to periodically wake up in the background, take a reading, and allow the system to go back to sleep. The Android operating system will occasionally delay the wake-up signal in order to batch wake-ups and thereby conserve energy; however, this delay is usually only 5-10 seconds. So, if you configure a Polling Probe to poll every 60 seconds, you may see actual polling delays of 65-70 seconds and maybe even more. This is by design within Android and cannot be changed.
