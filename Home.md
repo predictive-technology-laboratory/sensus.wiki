@@ -21,10 +21,14 @@ If you would like to try out the beta (early release) versions of Sensus for And
 # Citing Sensus
 If you are using Sensus in your research and would like to cite it, please use the following citation:
 
-"H. Xiong, Y. Huang, L. E. Barnes, and M. S. Gerber. Sensus: A Cross-Platform, General-Purpose System for Mobile Crowdsensing in Human-Subject Studies. In _Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing_. In Press."
+"H. Xiong, Y. Huang, L. E. Barnes, and M. S. Gerber. Sensus: A Cross-Platform, General-Purpose System for Mobile Crowdsensing in Human-Subject Studies. In _Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing_. Pages 415-426. ACM, 2016."
 
 # Support
-Have questions or suggestions? Interested in using Sensus in one of your studies? Please contact uva.ptl@gmail.com. Also, take a look at our [[Common Problems]] page.
+Have questions or suggestions? Interested in using Sensus in one of your studies? Try one of the following.
+* Post your question to the [Sensus Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing)
+* Email us at uva.ptl@gmail.com
+* Check the [[Common Problems]] page
+* Log an [issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) on GitHub
 
 # Developing Sensus
 Sensus has been developed under the Apache 2.0 license, and you are welcome to contribute to its development. Below, you will find some useful information:
