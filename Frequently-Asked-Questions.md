@@ -1,0 +1,2 @@
+* Is it possible to distribute the Android Sensus APK with a specific protocol? Yes, but you would need to create your own build of Sensus from source, embed the Protocol within this build, and distribute the build via APK or Play Store.
+* Is it possible to view the content of a Protocol file? No, all Protocol files are encrypted.
