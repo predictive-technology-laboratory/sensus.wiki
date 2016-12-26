@@ -14,7 +14,7 @@ Sensus's key features include the following:
 * **Randomized controlled trials of sensing plans** Multiple sensing plans can be combined into a bundle, which is then delivered to participants. Upon receipt, participants are randomly assigned to one of the plans. This supports randomized controlled trials of plan variations.
 
 # Obtaining and Using Sensus
-Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We are developing an end-user [[Manual|Sensus Manual]]. Take a look at our [[Common Problems]] page for tips on using Sensus. You can also take a look at the [[Contributed Resources]] from others who have used Sensus.
+Sensus is available for Android from [the Google Play Store](https://play.google.com/store/apps/details?id=edu.virginia.sie.ptl.sensus) and for iOS from [iTunes](https://itunes.apple.com/us/app/sensus-uva/id1053498740). We are developing an end-user [[Manual|Sensus Manual]]. Take a look at our [[Common Problems]] and [[Frequently Asked Questions]] pages for tips on using Sensus. You can also take a look at the [[Contributed Resources]] from others who have used Sensus.
 
 If you would like to try out the beta (early release) versions of Sensus for Android, you can join the testing program [here](https://play.google.com/apps/testing/edu.virginia.sie.ptl.sensus).
 
