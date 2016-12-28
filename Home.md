@@ -25,10 +25,10 @@ If you are using Sensus in your research and would like to cite it, please use t
 
 # Support
 Have questions or suggestions? Interested in using Sensus in one of your studies? Try one of the following.
-* Post your question to the [Sensus Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing)
-* Email us at uva.ptl@gmail.com
-* Check the [[Common Problems]] page
-* Log an [issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) on GitHub
+* Post your question to the [Sensus Google Group](https://groups.google.com/forum/#!forum/sensus-mobile-sensing).
+* Email us at uva.ptl@gmail.com.
+* Check the [[Common Problems]] and [[Frequently Asked Questions]] pages.
+* Log an [issue](https://github.com/predictive-technology-laboratory/sensus/issues/new) on GitHub.
 
 # Developing Sensus
 Sensus has been developed under the Apache 2.0 license, and you are welcome to contribute to its development. Below, you will find some useful information:
