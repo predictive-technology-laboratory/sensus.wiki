@@ -12,15 +12,15 @@ In addition to what is defined for [[Probes|Probe#data-and-anonymization]], Scri
 * `InputId`:  Identifier for an within the script. This does not change across invocations of the script.
 * `RunId`:  Identifier for a particular invocation of a script. This changes for each new invocation of the script.
 * `Response`:  User's response to an input within the script.
-* `Triggering Datum ID`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
+* `TriggerDatumId`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
 * `Latitude`:  Latitude of GPS reading taken when user submitted the response (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when user submitted the response (if enabled).
-* `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
 * `RunTimestamp`:  Timestamp of when a script survey was made available to the user for completion.
+* `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
 * `CompletionRecords`:  A trace of activity for the input.
 * `SubmissionTimestamp`:  Timestamp of when the user tapped the Submit button on the survey form.
 
-Note:  The `Timestamp` field described for all [[Probes|Probe#data-and-anonymization]] indicates the time when the particular input (e.g., text box) was completed by the user. Compare this with `LocationTimestamp`, `RunTimestamp`, and `SubmissionTimestamp` above.
+Note:  The `ScriptDatum.Timestamp` field described for all [[Probes|Probe#data-and-anonymization]] indicates the time when the particular input (e.g., text box) was completed by the user. Compare this with `LocationTimestamp`, `RunTimestamp`, and `SubmissionTimestamp` above.
 
 When a user submits a survey, a `ScriptDatum` object with the above fields is submitted for each input in the survey (e.g., each text entry, multiple-choice item, etc.). However, if the user does not submit the survey, no such `ScriptDatum` objects will be submitted. As a means of tracking the deployment and response/non-response of surveys, Sensus also submits an additional `ScriptRunDatum` object each time the survey is displayed to the user, regardless of whether the user ends up submitting their survey answers. These `ScriptRunDatum` objects have the following fields:
 
@@ -32,3 +32,5 @@ When a user submits a survey, a `ScriptDatum` object with the above fields is su
 * `Latitude`:  Latitude of GPS reading taken when the survey was displayed to the user (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when the survey was displayed to the user (if enabled).
 * `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
+
+Note:  The `ScriptRunDatum.Timestamp` field described for all [[Probes|Probe#data-and-anonymization]] indicates the time when the script survey was made available to the user for completion. It will equal `ScriptDatum.RunTimestamp` for any `ScriptDatum` objects that end up being submitted by the user.
