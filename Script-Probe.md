@@ -28,7 +28,7 @@ When a user submits a survey, a `ScriptDatum` object with the above fields is su
 * `ScriptName`:  Descriptive name for a script.
 * `RunId`:  Identifier for a particular invocation of a script. This changes for each new invocation of the script.
 * `ScheduledTimestamp`:  Some scripts are triggered by other probes, and some scripts are scheduled. If the script is of the latter type, this field indicates when the script was scheduled to run.
-* `Triggering Datum ID`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
+* `TriggerDatumId`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
 * `Latitude`:  Latitude of GPS reading taken when the survey was displayed to the user (if enabled).
 * `Longitude`:  Longitude of GPS reading taken when the survey was displayed to the user (if enabled).
 * `LocationTimestamp`:  Timestamp of GPS reading (if enabled).
