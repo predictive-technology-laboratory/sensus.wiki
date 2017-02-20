@@ -45,6 +45,7 @@ Privacy and anonymization are described [[here|Privacy and Anonymization]].
 * [[Acceleration|Accelerometer Probe]] (Android, iOS)
 * [[Altitude|Altitude Probe]] (Android, iOS)
 * [[Compass heading|Compass Probe]] (Android, iOS)
+* [[Estimote beacons|Estimote Beacon Probe]] (Android, iOS)
 * [[Location|Location Probe]] (Android, iOS)
 * [[Points of interest proximity|Points of Interest Proximity Probe]] (Android, iOS)
 * [[Speed|Speed Probe]] (Android, iOS)
