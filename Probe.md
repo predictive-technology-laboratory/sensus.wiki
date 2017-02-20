@@ -8,6 +8,7 @@ All Probes (whether [[Polling|Polling Probe]] or [[Listening|Listening Probe]]) 
 
 * `Enabled`:  Whether the probe is enabled.
 * `Store Data`:  Whether the Probe should store the data it collects. This might be turned off if the Probe is used to trigger [[scripts|Script Probe]] but the probed data are not needed.
+* `Run Local Commit On Store`:  Whether the Probe should run a local commit cycle each time the Probe generates data.
 * `Max Chart Data Count`:  How much data to save from the probe for the purpose of [[charting|Viewing Probe Data]].
 
 # Data and Anonymization
