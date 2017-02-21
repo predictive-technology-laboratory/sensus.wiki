@@ -3,7 +3,7 @@ Sensus uses [Estimote Proximity Beacons](http://estimote.com/#get-beacons) to tr
 # Configuration
 In addition to the parameters defined for [[Listening Probes|Listening Probe#configuration]], the Estimote Beacon Probe defines the following parameters:
 
-* `Beacons (One Per Line)`:  Beacon specifications in the format `identifier:uuid:major:minor` as defined [by Estimote](http://developer.estimote.com/ibeacon). One such specification per line.
+* `Beacons (One Per Line)`:  Beacon specifications in the format `identifier:uuid:major:minor` as defined [by Estimote](http://developer.estimote.com/ibeacon). If `identifier` is not specified then a random one will be generated. One such specification should be placed on each line.
 * `Foreground Scan Period (Seconds)`:  How long to scan for beacons in range when Sensus is in the foreground. Only affects Android.
 * `Foreground Wait Period (Seconds)`:  How long to wait between scans when Sensus is in the foreground. Only affects Android.
 * `Background Scan Period (Seconds)`:  How long to scan for beacons in range when Sensus is in the background. Only affects Android.
