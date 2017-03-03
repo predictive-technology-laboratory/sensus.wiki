@@ -12,7 +12,7 @@ You can also obtain source packages for SensusR directly from the Sensus GitHub 
     install.packages("/path/to/SensusR_VERSION.tar.gz", repos = NULL, type = "source")
 
 In the above command, VERSION is the SensusR version that you are installing. After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use. Some notes on these releases follow:
-* [2.1.0](https://github.com/predictive-technology-laboratory/sensus/raw/develop/SensusR/Releases/SensusR_2.1.0.tar.gz):  In order to plot location data, you'll need to reinstall the `ggmap` package from source with `install.packages("ggmap", type = "source")`.
+* 2.1.0:  In order to plot location data, you'll need to reinstall the `ggmap` package from source with `install.packages("ggmap", type = "source")`.
 
 # Obtaining Sensus Data
 The approach to obtaining your Sensus data will depending on how you have configured your [[Protocol]]. In particular, it will depend on your choice of [[Local Data Store]], [[Remote Data Store]], and configuration of each. Below are some common configurations and approaches for downloading the associated Sensus data.
