@@ -1,11 +1,18 @@
 SensusR is a package written for the [R Statistical Computing Environment](http://www.r-project.org). The purpose of SensusR is to make ingest, analysis, and visualization of Sensus data straightforward.
 
 # Installing SensusR
-SensusR is available directly through [CRAN](http://cran.r-project.org/web/packages/SensusR/index.html), but you should probably install it via the usual method (`install.packages` on the command line or through the menu system in RStudio). You can also obtain source packages for SensusR directly from the GitHub [repository](https://github.com/MatthewGerber/sensus/tree/master/SensusR/Releases). If you download the source archive, use the following command to install the package, editing the path appropriately for your machine:
+There are several options for installing SensusR.
+
+## From CRAN
+SensusR is available directly through [CRAN](http://cran.r-project.org/web/packages/SensusR/index.html), but you should probably install it via the usual method (`install.packages` on the command line or through the menu system in RStudio).
+
+## From Source
+You can also obtain source packages for SensusR directly from the Sensus GitHub [repository](https://github.com/MatthewGerber/sensus/tree/master/SensusR/Releases). If you download one of these source archives, use the following command to install the package, editing the path appropriately for your machine:
 
     install.packages("/path/to/SensusR_VERSION.tar.gz", repos = NULL, type = "source")
 
-In the above command VERSION is the SensusR version that you are installing. After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use.
+In the above command, VERSION is the SensusR version that you are installing. After installation, call `library(SensusR)` to load the package and see the package help for details on available functions and their use. Some notes on these releases follow:
+* [2.1.0](https://github.com/predictive-technology-laboratory/sensus/raw/develop/SensusR/Releases/SensusR_2.1.0.tar.gz):  In order to plot location data, you'll need to reinstall the `ggmap` package from source with `install.packages("ggmap", type = "source")`.
 
 # Obtaining Sensus Data
 The approach to obtaining your Sensus data will depending on how you have configured your [[Protocol]]. In particular, it will depend on your choice of [[Local Data Store]], [[Remote Data Store]], and configuration of each. Below are some common configurations and approaches for downloading the associated Sensus data.
