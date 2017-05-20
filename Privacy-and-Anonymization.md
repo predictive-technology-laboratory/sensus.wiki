@@ -19,7 +19,7 @@ Do the following to implement SSL certificate pinning within Sensus for the AWS 
 
     `openssl s_client -connect server.com:443 -servername server.com | openssl x509 -pubkey -noout`
 
-  * Add the extracted public encryption key to your AWS S3 remote data store.
+  * Add the extracted public encryption key to your AWS S3 remote data store, turn on SSL certificate pinning, and enter your domain name as the `Service URL` within the AWS S3 remote data store.
 
 # Asymmetric Encryption
 Sensus is able to use asymmetric key encryption to secure data before transmission from the device to a remote endpoint (e.g., AWS S3). This provides a layer of security on top of SSL encryption and certificate pinning. For example, even if an attacker is able to intercept and decrypt a service request (e.g., write data) to AWS S3 via a man-in-the-middle attack, the attacker would not be able to decrypt the Sensus data payload, which is encrypted with an additional public/private key pair that you control. This protects against two threats. First, it protects against the case where a man-in-the-middle has gained access to your pinned private encryption key and intercepts data. Second, it protects against unauthorized access to Sensus data payloads after storage within the intended system (e.g., within AWS S3). In the latter case, the data payloads are transferred to the correct server, but they live unencrypted on that system. Asymmetric encryption prevents unauthorized access to the data by ensuring that Sensus data payloads can only be decrypted by those who have the asymmetric private encryption key.
@@ -29,5 +29,7 @@ To use asymmetric data encryption within Sensus, you must generate a public/priv
 * Generate a 2048-bit `RSA PRIVATE KEY`:  `openssl genrsa -des3 -out private.pem 2048`
 * Convert the `RSA PRIVATE KEY` to a `PRIVATE KEY`:  `openssl pkcs8 -topk8 -nocrypt -in private.pem`
 * Extract the `PUBLIC KEY` for entering into your Sensus [[Protocol]]:  `openssl rsa -in private.pem -outform PEM -pubout -out public.pem`
+* Use the `PUBLIC KEY` (public.pem) within your Sensus [[Protocol]].
+* Turn on the `Encrypt` option within your AWS S3 remote data store.
 
-Keep all `PRIVATE KEY` information safe and secure. Do not share it. Use the `PUBLIC KEY` (public.pem) within your Sensus [[Protocol]] to encrypt data payloads.
+Keep all `PRIVATE KEY` information safe and secure. Do not share it.
