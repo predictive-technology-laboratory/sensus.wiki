@@ -12,6 +12,15 @@ Once Sensus is configured with a [[Protocol]], it will be able to collect, save,
 # SSL Certificate Pinning
 Sensus is able to transmit data from the device to remote servers (e.g., AWS S3). Sensus implements SSL certificate pinning to prevent man-in-the-middle attacks in which a third party poses as the remote server to intercept data. Certificate pinning is achieved by embedding the expected SSL public encryption key within the Sensus [[Protocol]]. Upon connecting to the AWS S3 server, Sensus receives the SSL public encryption key that the server wishes to use to secure the connection. If the server provides the expected public key (i.e., the one embedded within the [[Protocol]], then we can be more confident that either (1) the server is actually our AWS S3 server, or (2) the server is a man-in-the-middle that is trying to use our public encryption key. In the latter case, as long as we have maintained control of the private key, the man-in-the-middle will not be able to decrypt data encrypted with the public encryption key. If the server does not provide the expected public key, Sensus will refuse to transmit data over the connection because it could potentially be decrypted by a man-in-the-middle server that holds the associated private encryption key.
 
+Do the following to implement SSL certificate pinning within Sensus for the AWS S3 remote data store:
+  * Set up an AWS CloudFront reverse proxy from a domain name that you own to the official AWS S3 endpoint. Use your domain name as the endpoint within the [[AWS S3 remote data store|Amazon Simple Storage Service (S3) Remote Data Store]].
+  * Install a new certificate into your CloudFront server using the AWS Certificate Manager.
+  * Extract the public encryption key from your CloudFront endpoint using a command such as the following, where `server.com` is the domain name that you own.
+
+    `openssl s_client -connect server.com:443 -servername server.com | openssl x509 -pubkey -noout`
+
+  * Add the extracted public encryption key to your AWS S3 remote data store.
+
 # Asymmetric Encryption
 Sensus is able to use asymmetric key encryption to secure data before transmission from the device to a remote endpoint (e.g., AWS S3). This provides a layer of security on top of SSL encryption that is used to secure the connection between Sensus and the remote endpoint. For example, even if an attacker is able to intercept and decrypt a service request (e.g., write data) to AWS S3 via a man-in-the-middle attack, the attacker would not be able to decrypt Sensus data, which are encrypted with an additional public/private key pair that you control. In order to do this, you must generate your public/private key pair and enter the public key within the [[Protocol]]. You can generate a public/private key pair in the appropriate format using the following steps (on Mac):
 
