@@ -41,7 +41,8 @@ In addition to the parameters defined for [[Remote Data Stores|Remote Data Store
 * `Cognito Pool Id`:  The Amazon Cognito identity pool identifier to use for access to S3 (output by the setup script above). Note that Amazon Cognito is not available for all regions. The default region associated with the account, therefore, must be changed to one of the [supported regions](http://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/). This can be done easily by running the `aws configure` command.
 * `Compress`:  Whether or not to compress the files submitted to S3 via gzip.
 * `Encrypt`:  Whether or not to apply asymmetric key encryption to S3 data payloads. If this is enabled, then you must provide a public encryption key to the [[Protocol]]. You can generate a public encryption key following [[these instructions|Privacy and Anonymization#asymmetric-encryption]].
-* `Service URL`:  Alternative URL to use for S3, instead of the default.
+* `Service URL`:  Alternative URL to use for S3, instead of the default. Used to set up SSL certificate pinning.
+* `SSL Public Key`:  Pinned SSL public encryption key.
 
 # Downloading Data from Amazon S3
 Install the [AWS Command Line Interface](http://aws.amazon.com/cli). Assuming you have created and populated an S3 bucket named `BUCKET` and a folder named `EXPERIMENT`, you can download all of your Sensus data in a few different ways:
