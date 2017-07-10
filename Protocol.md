@@ -5,6 +5,9 @@ To share a Protocol, tap it and select "Share". Choose the medium (e.g., via ema
 
 To load a Protocol into Sensus, access it via the sharing mechanism designated in the previous step. For example, if the Protocol has been shared with you via email attachment, then open your phone's email app and tap the attachment to download it and load it into Sensus. If the Protocol has been shared with you via HTTP hyperlink, then tap the hyperlink to download it and load it into Sensus.
 
+Common sharing/loading issues:
+* If participants are using an iPhone with the Gmail app, they will not be able to load protocols via email attachment or URL embedded within an email. Instead, they will need to copy (press and hold) the URL in their email, open Safari, and paste the URL into the address bar. This is a limitation of iOS, and we have not found a solution for it. Please email us at uva.ptl@gmail.com if you encounter this problem.
+
 # Locking and Unlocking a Protocol
 As the experimenter, you can lock a Protocol (i.e., make it read-only) by tapping the Protocol, selecting "Lock", and entering a password. Recipients of the Protocol will be able to load the locked Protocol into Sensus and start/stop it; however, they will not be able to edit the Protocol's configuration without the password.
 
