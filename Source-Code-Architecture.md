@@ -1,6 +1,6 @@
 The conceptual organization of Sensus is shown below:
 
-![sensus architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Architecture/Conceptual.png)
+![sensus architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Graphics/Conceptual.png)
 
 From the user's perspective, the highest-level object in the Sensus system is the [[Protocol]], which is a container for [[Probes|Probe]] and [[Data Stores|Data Store]]. These objects interact as shown above, gathering, storing, and exchanging information as instructed by the Protocol. Sensus can run multiple Protocols concurrently, each with its own configuration. On top of all of this, Sensus is designed to run on Android, iOS, and Windows Phone, three very different mobile operating systems with drastically different architectures, programming languages, security paradigms, data models, and user interface specifications. The ease with which we have been able to accomplish all of this is a testament to the power of the Xamarin framework. Xamarin enables us to implement a very large, shared foundation for the Sensus system. This shared foundation includes the most complex and development-intensive elements:  everything from the scheduling of Probes and Data Stores to the entire user interface (UI) is implemented in a single set of cross-platform source code files. Our platform-specific implementations (e.g., for Android- or iOS-specific hardware sensor APIs) are often 10-20 lines long. To the user, it appears that we have implemented Sensus with native languages and UI toolkits, once for Android, once for iOS, and once for Windows Phone. In fact, we have implemented nearly everything just one time, including the UI, using 100% C# within a single development environment.
 
@@ -9,7 +9,7 @@ The following sections and pages introduce the architecture of Sensus from a sou
 # Overall Organization
 The overall organization of the Sensus codebase is shown below:
 
-![source architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Architecture/Source.png)
+![source architecture](https://github.com/predictive-technology-laboratory/sensus/blob/master/Graphics/Source.png)
 
 At the bottom layer are two projects, `SensusService` and `SensusUI`. If you are familiar with the model-view (MV) and model-view-controller (MVC) paradigms, you can think of `SensusService` as containing model classes and `SensusUI` as containing view classes. All UI implementations should reside in `SensusUI`. Everything else should reside in `SensusService`. These two projects form a shared foundation for all Sensus deployments. They are incorporated into upper layers through the [Shared Project](http://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/sharing_code_options/#Shared_Projects) mechanism. For example, when you compile the `Sensus.Android` project, you automatically pull in the `SensusService` and `SensusUI` projects. The same thing happens when you compile the `Sensus.iOS` and `Sensus.WinPhone` projects. These compilations produce native Android, iOS, and Windows Phone binaries, respectively.
 
