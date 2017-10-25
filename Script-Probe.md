@@ -9,7 +9,7 @@ In addition to what is defined for [[Probes|Probe#data-and-anonymization]], Scri
 * `ScriptId`:  Identifier for a script. This does not change across invocations of the script.
 * `ScriptName`:  Descriptive name for a script.
 * `GroupId`:  Identifier for a set of inputs within the script. This does not change across invocations of the script.
-* `InputId`:  Identifier for an within the script. This does not change across invocations of the script.
+* `InputId`:  Identifier for an input within the script. This does not change across invocations of the script.
 * `RunId`:  Identifier for a particular invocation of a script. This changes for each new invocation of the script.
 * `Response`:  User's response to an input within the script.
 * `TriggerDatumId`:  If the script is triggered by a Datum from another probe, this is the Id of that datum.
