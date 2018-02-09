@@ -21,7 +21,7 @@ If you would like to try out the beta (early release) versions of Sensus for And
 # Citing Sensus
 If you are using Sensus in your research and would like to cite it, please use the following citation:
 
-"H. Xiong, Y. Huang, L. E. Barnes, and M. S. Gerber. Sensus: A Cross-Platform, General-Purpose System for Mobile Crowdsensing in Human-Subject Studies. In _Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing_, pages 415-426. ACM, 2016."
+"[H. Xiong, Y. Huang, L. E. Barnes, and M. S. Gerber. Sensus: A Cross-Platform, General-Purpose System for Mobile Crowdsensing in Human-Subject Studies. In _Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing_, pages 415-426. ACM, 2016](https://dl.acm.org/citation.cfm?id=2971711)"
 
 # Support
 Have questions or suggestions? Interested in using Sensus in one of your studies? Try one of the following.
