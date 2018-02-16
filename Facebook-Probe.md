@@ -1,1 +1,0 @@
-Available on Android and iOS 9.0 and higher.
